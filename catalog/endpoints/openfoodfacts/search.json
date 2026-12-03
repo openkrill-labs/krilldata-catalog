@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "openfoodfacts/search",
+  "platform": "openfoodfacts",
+  "resource": "search",
+  "name": "Open Food Facts search",
+  "description": "Food products in Open Food Facts matching a name or brand, with barcode and Nutri-Score.",
+  "tier": 1,
+  "freshness": "search",
+  "input": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120,
+        "description": "Product name or brand"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 50,
+        "default": 10,
+        "description": "1-50, default 10"
+      }
+    },
+    "required": [
+      "query"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:openfoodfacts/search"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

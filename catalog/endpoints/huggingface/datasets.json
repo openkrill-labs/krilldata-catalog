@@ -1,0 +1,66 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "huggingface/datasets",
+  "platform": "huggingface",
+  "resource": "datasets",
+  "name": "Hugging Face datasets",
+  "description": "Dataset repositories on Hugging Face, with downloads, task categories and licenses.",
+  "tier": 1,
+  "freshness": "analytics",
+  "input": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120,
+        "description": "Free text matched against dataset names and cards"
+      },
+      "author": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80,
+        "description": "Only datasets published by this account"
+      },
+      "sort": {
+        "type": "string",
+        "enum": [
+          "downloads",
+          "likes",
+          "trending",
+          "modified",
+          "created"
+        ],
+        "default": "downloads",
+        "description": "downloads, likes, trending, modified or created, default downloads"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 100,
+        "default": 20,
+        "description": "1-100 datasets, default 20"
+      }
+    }
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:huggingface/datasets"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

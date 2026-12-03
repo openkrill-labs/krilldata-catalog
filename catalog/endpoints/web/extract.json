@@ -1,0 +1,43 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "web/extract",
+  "platform": "web",
+  "resource": "extract",
+  "name": "Web extract",
+  "description": "Structured data a page publishes: JSON-LD, Open Graph, Twitter cards and meta tags.",
+  "tier": 1,
+  "freshness": "post",
+  "input": {
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string",
+        "minLength": 4,
+        "description": "Page URL to read"
+      }
+    },
+    "required": [
+      "url"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:web/extract"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

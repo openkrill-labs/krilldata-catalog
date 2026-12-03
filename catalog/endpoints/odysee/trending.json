@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "odysee/trending",
+  "platform": "odysee",
+  "resource": "trending",
+  "name": "Odysee trending",
+  "description": "Odysee videos and files trending right now.",
+  "tier": 1,
+  "freshness": "analytics",
+  "input": {
+    "type": "object",
+    "properties": {
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 32,
+        "default": 20,
+        "description": "1-32, default 20"
+      }
+    }
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:odysee/trending"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

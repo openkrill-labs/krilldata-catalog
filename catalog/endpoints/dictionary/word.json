@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "dictionary/word",
+  "platform": "dictionary",
+  "resource": "word",
+  "name": "Free Dictionary word",
+  "description": "One Free Dictionary dictionary entry: phonetics, audio, parts of speech, definitions, synonyms and antonyms.",
+  "tier": 1,
+  "freshness": "analytics",
+  "input": {
+    "type": "object",
+    "properties": {
+      "word": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 40,
+        "description": "One word, such as moon"
+      },
+      "language": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 2,
+        "default": "en",
+        "description": "Two-letter language code, default en"
+      }
+    },
+    "required": [
+      "word"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:dictionary/word"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

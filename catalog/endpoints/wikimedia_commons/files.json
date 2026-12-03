@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "wikimedia_commons/files",
+  "platform": "wikimedia_commons",
+  "resource": "files",
+  "name": "Wikimedia Commons files",
+  "description": "Files inside one Wikimedia Commons category, each with url, size, mime, uploader and licence.",
+  "tier": 1,
+  "freshness": "search",
+  "input": {
+    "type": "object",
+    "properties": {
+      "category": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "description": "Commons category name, with or without the Category: prefix"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 25,
+        "default": 10,
+        "description": "1-25 files, default 10"
+      }
+    },
+    "required": [
+      "category"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:wikimedia_commons/files"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

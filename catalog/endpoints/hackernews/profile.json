@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "hackernews/profile",
+  "platform": "hackernews",
+  "resource": "profile",
+  "name": "Hacker News profile",
+  "description": "A Hacker News user by username: karma, about text, account creation date and how many items they submitted.",
+  "tier": 1,
+  "freshness": "profile",
+  "input": {
+    "type": "object",
+    "properties": {
+      "handle": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 64,
+        "pattern": "^[\\w.-]+(@[\\w.-]+)?$",
+        "description": "Account handle"
+      }
+    },
+    "required": [
+      "handle"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:hackernews/profile"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

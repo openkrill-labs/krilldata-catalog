@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "musicbrainz/search",
+  "platform": "musicbrainz",
+  "resource": "search",
+  "name": "MusicBrainz search",
+  "description": "MusicBrainz artists matching a name, with type, country, active years and the MusicBrainz id other cells take.",
+  "tier": 1,
+  "freshness": "search",
+  "input": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120,
+        "description": "Artist name, such as Radiohead"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 50,
+        "default": 10,
+        "description": "1-50, default 10"
+      }
+    },
+    "required": [
+      "query"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:musicbrainz/search"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://data.openkrill.app/catalog/schema/endpoint.schema.json",
+  "title": "KrillData catalog endpoint",
+  "description": "One callable endpoint: GET https://data.openkrill.app/v1/<id> with one API key, or call_endpoint over MCP. File path: catalog/endpoints/<platform>/<resource with / as .>.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "platform", "resource", "name", "description", "tier", "freshness", "input", "output", "price_micro_usd", "rails", "providers", "legal", "status"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "type": "string", "pattern": "^[a-z0-9_]+/[a-z0-9_./-]+$", "description": "The gateway path, platform/resource" },
+    "platform": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "resource": { "type": "string", "pattern": "^[a-z0-9_-]+(/[a-z0-9_-]+)*$" },
+    "name": { "type": "string", "minLength": 1 },
+    "description": { "type": "string", "minLength": 10, "description": "One line an agent can pick the endpoint from" },
+    "tier": { "enum": [1, 5, 10], "description": "Price tier: 1 standard, 5 advanced, 10 premium" },
+    "freshness": { "enum": ["profile", "post", "comments", "search", "analytics"], "description": "Cache class: profile 15 min, post 10 min, comments 5 min, search 2 min, analytics 30 min" },
+    "input": { "$ref": "input.schema.json" },
+    "output": { "type": "object", "description": "JSON Schema of the response data; every KrillData endpoint answers the unified envelope" },
+    "price_micro_usd": { "type": "integer", "minimum": 0, "description": "Price per live call in micro-USD (1 USD = 1,000,000). Generated from the tier; a cached, empty or failed answer costs 0" },
+    "rails": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "enum": ["card", "grant", "x402"] },
+      "description": "Balances that may pay: card (Polar, PayPal packs), grant (the free sign-up credit), x402 (USDC). Social endpoints take x402 only. Generated"
+    },
+    "providers": {
+      "type": "array",
+      "description": "Who fulfils the call, in default order. With several, the gateway may route by measured health (ROUTING). Empty for a stub",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "binding"],
+        "properties": {
+          "id": { "enum": ["krilldata", "agent-tools"], "description": "krilldata: our own adapter. agent-tools: an OpenKrill /v1/data tool on api.openkrill.app" },
+          "binding": { "type": "string", "pattern": "^(own:[a-z0-9_]+/[a-z0-9_./-]+|agent-tools:[a-z0-9-]+\\.[a-z]+\\.(list|get))$", "description": "own:<path> or agent-tools:<tool id>" },
+          "params": {
+            "type": "object",
+            "additionalProperties": { "type": "string" },
+            "description": "Input name to the provider's param name, when they differ"
+          }
+        }
+      }
+    },
+    "legal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["verdict", "note"],
+      "properties": {
+        "verdict": { "enum": ["clean", "social", "controversial", "prohibited", "unaudited"] },
+        "note": { "type": "string" },
+        "robots": { "enum": ["allowed", "blocked"] },
+        "terms": { "enum": ["allowed", "official-api", "blocked", "unverified"] }
+      },
+      "description": "The 2026-11-30 legal and terms audit (docs/legal-audit.csv) and the 2026-10-29 robots/terms check. Generated"
+    },
+    "status": {
+      "enum": ["listed", "social", "unlisted", "held", "hidden", "stub"],
+      "description": "listed: in the public catalog. social: KrillData Social, x402 only. unlisted: routed but not through QA. held: refused by the legal audit. hidden: withdrawn by QA. stub: answers 501. Generated"
+    }
+  }
+}

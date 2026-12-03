@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "economy/government-contracts",
+  "platform": "economy",
+  "resource": "government-contracts",
+  "name": "Economy government contracts",
+  "description": "Recent US federal contract awards, sorted by amount, with recipient, agency and dates.",
+  "tier": 5,
+  "freshness": "analytics",
+  "input": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80,
+        "description": "Keyword to filter awards, for example software"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 100,
+        "default": 10,
+        "description": "1-100, default 10"
+      }
+    }
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:economy/government-contracts"
+    }
+  ],
+  "price_micro_usd": 7500,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

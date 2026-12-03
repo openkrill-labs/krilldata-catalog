@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "uniprot/record",
+  "platform": "uniprot",
+  "resource": "record",
+  "name": "UniProt record",
+  "description": "One UniProt record: title, creators, type, doi, license and download counts.",
+  "tier": 1,
+  "freshness": "post",
+  "input": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 60,
+        "description": "Record id, doi or record url"
+      }
+    },
+    "required": [
+      "id"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:uniprot/record"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "pinterest/search",
+  "platform": "pinterest",
+  "resource": "search",
+  "name": "Pinterest search",
+  "description": "Pinterest pins matching a keyword.",
+  "tier": 1,
+  "freshness": "search",
+  "input": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120,
+        "description": "Search text"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 50,
+        "default": 10,
+        "description": "1-50, default 10"
+      }
+    },
+    "required": [
+      "query"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:pinterest/search"
+    }
+  ],
+  "price_micro_usd": 3000,
+  "rails": [
+    "x402"
+  ],
+  "legal": {
+    "verdict": "social",
+    "note": "KrillData Social: public data only, nothing behind a login, no media files, no people dossiers or follower graphs; the opt-out list applies. You use the data lawfully and in line with the source platform's terms (https://data.openkrill.app/terms, section 3A). Paid with x402 only."
+  },
+  "status": "social"
+}

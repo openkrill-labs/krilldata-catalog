@@ -1,0 +1,43 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "jobs/post",
+  "platform": "jobs",
+  "resource": "post",
+  "name": "Jobs post",
+  "description": "One remote job posting by URL: title, company, location, salary, dates and full description.",
+  "tier": 1,
+  "freshness": "post",
+  "input": {
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string",
+        "format": "uri",
+        "description": "remoteok.com job link, such as https://remoteok.com/remote-jobs/<slug>"
+      }
+    },
+    "required": [
+      "url"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:jobs/post"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

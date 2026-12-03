@@ -1,0 +1,927 @@
+{
+  "$schema": "./schema/platforms.schema.json",
+  "platforms": [
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "category": "social",
+      "endpoints": [
+        "profile",
+        "profile/posts",
+        "post/comments",
+        "hashtag",
+        "trending"
+      ]
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "category": "social",
+      "endpoints": [
+        "profile"
+      ]
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "category": "video",
+      "endpoints": [
+        "channel",
+        "video",
+        "search",
+        "transcript",
+        "hashtag",
+        "channel/videos",
+        "channel/shorts",
+        "channel/playlists",
+        "channel/lives",
+        "channel/about",
+        "channel/community-posts",
+        "community-post",
+        "playlist",
+        "playlist/items",
+        "video/related",
+        "search/suggestions",
+        "search/advanced",
+        "search/playlists",
+        "video/thumbnails",
+        "channels",
+        "video/comments",
+        "video/comment/replies"
+      ]
+    },
+    {
+      "id": "twitter",
+      "name": "X",
+      "category": "social",
+      "endpoints": [
+        "profile",
+        "profile/posts",
+        "post",
+        "post/comments"
+      ]
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "category": "social",
+      "endpoints": [
+        "company/affiliated-pages",
+        "company/also-viewed",
+        "company/posts",
+        "company/jobs"
+      ]
+    },
+    {
+      "id": "threads",
+      "name": "Threads",
+      "category": "social",
+      "endpoints": [
+        "profile",
+        "profile/posts",
+        "post",
+        "post/comments",
+        "search"
+      ]
+    },
+    {
+      "id": "pinterest",
+      "name": "Pinterest",
+      "category": "social",
+      "endpoints": [
+        "profile",
+        "profile/posts",
+        "post",
+        "search",
+        "board",
+        "board/pins",
+        "user/boards"
+      ]
+    },
+    {
+      "id": "snapchat",
+      "name": "Snapchat",
+      "category": "social",
+      "endpoints": [
+        "profile",
+        "profile/posts"
+      ]
+    },
+    {
+      "id": "bluesky",
+      "name": "Bluesky",
+      "category": "social",
+      "endpoints": [
+        "profile",
+        "profile/posts",
+        "post",
+        "post/comments",
+        "search",
+        "trending",
+        "trending/topics",
+        "profile/lists",
+        "list",
+        "starter-pack",
+        "feed-generator",
+        "profile/feeds"
+      ]
+    },
+    {
+      "id": "mastodon",
+      "name": "Mastodon",
+      "category": "social",
+      "endpoints": [
+        "profile",
+        "profile/posts",
+        "post",
+        "post/comments",
+        "hashtag",
+        "trending",
+        "trending/posts",
+        "trending/links"
+      ]
+    },
+    {
+      "id": "lemmy",
+      "name": "Lemmy",
+      "category": "social",
+      "endpoints": [
+        "profile",
+        "profile/posts",
+        "post",
+        "post/comments",
+        "search",
+        "trending",
+        "community",
+        "community/posts",
+        "community/comments",
+        "communities"
+      ]
+    },
+    {
+      "id": "stackexchange",
+      "name": "Stack Exchange",
+      "category": "social",
+      "endpoints": [
+        "profile",
+        "profile/posts",
+        "post",
+        "post/comments",
+        "search",
+        "trending",
+        "profile/answers",
+        "profile/tags",
+        "profile/reputation",
+        "question/comments",
+        "questions",
+        "tags"
+      ]
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch",
+      "category": "video",
+      "endpoints": [
+        "profile",
+        "clip",
+        "user/videos",
+        "user/schedule",
+        "channel",
+        "search",
+        "games",
+        "streams"
+      ]
+    },
+    {
+      "id": "kick",
+      "name": "Kick",
+      "category": "video",
+      "endpoints": [
+        "channel",
+        "clip",
+        "search",
+        "trending"
+      ]
+    },
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "category": "social",
+      "endpoints": [
+        "item",
+        "post/comments",
+        "search",
+        "trending",
+        "profile",
+        "ask",
+        "show",
+        "jobs",
+        "new"
+      ]
+    },
+    {
+      "id": "google_play",
+      "name": "Google Play",
+      "category": "search",
+      "endpoints": [
+        "app-info"
+      ]
+    },
+    {
+      "id": "web",
+      "name": "Web",
+      "category": "search",
+      "endpoints": [
+        "page",
+        "links",
+        "discover",
+        "text",
+        "headers",
+        "feed",
+        "robots",
+        "sitemap",
+        "scrape",
+        "parse",
+        "extract",
+        "map",
+        "crawl"
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "Finance",
+      "category": "finance",
+      "endpoints": [
+        "fundamentals",
+        "statements",
+        "issuer",
+        "filings",
+        "frames"
+      ]
+    },
+    {
+      "id": "economy",
+      "name": "Economy",
+      "category": "finance",
+      "endpoints": [
+        "trending",
+        "search",
+        "indicator",
+        "consumer-spend",
+        "government-spend",
+        "government-contracts",
+        "imports",
+        "tourism-spend"
+      ]
+    },
+    {
+      "id": "jobs",
+      "name": "Jobs",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "post",
+        "linkedin/search"
+      ]
+    },
+    {
+      "id": "wikipedia",
+      "name": "Wikipedia",
+      "category": "search",
+      "endpoints": [
+        "summary",
+        "search",
+        "article",
+        "media",
+        "page/categories",
+        "category/members"
+      ]
+    },
+    {
+      "id": "youtube_shorts",
+      "name": "YouTube Shorts",
+      "category": "video",
+      "endpoints": [
+        "search"
+      ]
+    },
+    {
+      "id": "x_community",
+      "name": "X Communities",
+      "category": "social",
+      "endpoints": [
+        "post"
+      ]
+    },
+    {
+      "id": "bluesky_feed",
+      "name": "Bluesky Feeds",
+      "category": "social",
+      "endpoints": [
+        "search"
+      ]
+    },
+    {
+      "id": "dailymotion",
+      "name": "Dailymotion",
+      "category": "video",
+      "endpoints": [
+        "search",
+        "video"
+      ]
+    },
+    {
+      "id": "blogger",
+      "name": "Blogger",
+      "category": "social",
+      "endpoints": [
+        "blog/posts",
+        "blog/search"
+      ]
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face",
+      "category": "developer",
+      "endpoints": [
+        "models",
+        "model",
+        "datasets",
+        "spaces",
+        "papers",
+        "paper"
+      ]
+    },
+    {
+      "id": "npm",
+      "name": "npm",
+      "category": "developer",
+      "endpoints": [
+        "search",
+        "package",
+        "downloads"
+      ]
+    },
+    {
+      "id": "pypi",
+      "name": "PyPI",
+      "category": "developer",
+      "endpoints": [
+        "package",
+        "downloads",
+        "versions"
+      ]
+    },
+    {
+      "id": "cratesio",
+      "name": "crates.io",
+      "category": "developer",
+      "endpoints": [
+        "search",
+        "package",
+        "downloads",
+        "versions"
+      ]
+    },
+    {
+      "id": "rubygems",
+      "name": "RubyGems",
+      "category": "developer",
+      "endpoints": [
+        "search",
+        "package",
+        "versions"
+      ]
+    },
+    {
+      "id": "nuget",
+      "name": "NuGet",
+      "category": "developer",
+      "endpoints": [
+        "search",
+        "package",
+        "versions"
+      ]
+    },
+    {
+      "id": "packagist",
+      "name": "Packagist",
+      "category": "developer",
+      "endpoints": [
+        "search",
+        "package",
+        "versions"
+      ]
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "category": "developer",
+      "endpoints": [
+        "repos",
+        "search",
+        "repo"
+      ]
+    },
+    {
+      "id": "maven",
+      "name": "Maven Central",
+      "category": "developer",
+      "endpoints": [
+        "search",
+        "package",
+        "versions"
+      ]
+    },
+    {
+      "id": "open_vsx",
+      "name": "Open VSX",
+      "category": "developer",
+      "endpoints": [
+        "search",
+        "package",
+        "versions"
+      ]
+    },
+    {
+      "id": "golang",
+      "name": "Go Modules",
+      "category": "developer",
+      "endpoints": [
+        "package",
+        "versions"
+      ]
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "paper"
+      ]
+    },
+    {
+      "id": "crossref",
+      "name": "Crossref",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "doi"
+      ]
+    },
+    {
+      "id": "tvmaze",
+      "name": "TVmaze",
+      "category": "video",
+      "endpoints": [
+        "search",
+        "series",
+        "episodes",
+        "cast",
+        "schedule"
+      ]
+    },
+    {
+      "id": "peertube",
+      "name": "PeerTube",
+      "category": "video",
+      "endpoints": [
+        "search",
+        "trending",
+        "video",
+        "video/comments"
+      ]
+    },
+    {
+      "id": "shikimori",
+      "name": "Shikimori",
+      "category": "video",
+      "endpoints": [
+        "search",
+        "series",
+        "cast"
+      ]
+    },
+    {
+      "id": "zenodo",
+      "name": "Zenodo",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "record"
+      ]
+    },
+    {
+      "id": "musicbrainz",
+      "name": "MusicBrainz",
+      "category": "video",
+      "endpoints": [
+        "search",
+        "artist",
+        "album"
+      ]
+    },
+    {
+      "id": "openfoodfacts",
+      "name": "Open Food Facts",
+      "category": "commerce",
+      "endpoints": [
+        "search",
+        "product"
+      ]
+    },
+    {
+      "id": "internet_archive",
+      "name": "Internet Archive",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "details"
+      ]
+    },
+    {
+      "id": "gutendex",
+      "name": "Gutendex",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "book"
+      ]
+    },
+    {
+      "id": "pubmed",
+      "name": "PubMed",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "paper"
+      ]
+    },
+    {
+      "id": "datacite",
+      "name": "DataCite",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "doi"
+      ]
+    },
+    {
+      "id": "genbank",
+      "name": "GenBank",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "record"
+      ]
+    },
+    {
+      "id": "ncbi_protein",
+      "name": "NCBI Protein",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "record"
+      ]
+    },
+    {
+      "id": "ncbi_taxonomy",
+      "name": "NCBI Taxonomy",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "record"
+      ]
+    },
+    {
+      "id": "wikidata",
+      "name": "Wikidata",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "entity"
+      ]
+    },
+    {
+      "id": "gbif",
+      "name": "GBIF",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "record"
+      ]
+    },
+    {
+      "id": "europepmc",
+      "name": "Europe PMC",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "record"
+      ]
+    },
+    {
+      "id": "vimeo",
+      "name": "Vimeo",
+      "category": "video",
+      "endpoints": [
+        "video"
+      ]
+    },
+    {
+      "id": "odysee",
+      "name": "Odysee",
+      "category": "video",
+      "endpoints": [
+        "search",
+        "video",
+        "profile/posts",
+        "trending"
+      ]
+    },
+    {
+      "id": "radio_browser",
+      "name": "Radio Browser",
+      "category": "video",
+      "endpoints": [
+        "search",
+        "record"
+      ]
+    },
+    {
+      "id": "usgs",
+      "name": "USGS Earthquakes",
+      "category": "search",
+      "endpoints": [
+        "record"
+      ]
+    },
+    {
+      "id": "uniprot",
+      "name": "UniProt",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "record"
+      ]
+    },
+    {
+      "id": "clinicaltrials",
+      "name": "ClinicalTrials.gov",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "record"
+      ]
+    },
+    {
+      "id": "nvd",
+      "name": "NVD",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "record"
+      ]
+    },
+    {
+      "id": "openfda",
+      "name": "openFDA",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "record"
+      ]
+    },
+    {
+      "id": "cleveland_museum",
+      "name": "Cleveland Museum of Art",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "artwork"
+      ]
+    },
+    {
+      "id": "audius",
+      "name": "Audius",
+      "category": "video",
+      "endpoints": [
+        "search",
+        "track"
+      ]
+    },
+    {
+      "id": "ensembl",
+      "name": "Ensembl",
+      "category": "search",
+      "endpoints": [
+        "record",
+        "sequence",
+        "region"
+      ]
+    },
+    {
+      "id": "rcsb_pdb",
+      "name": "RCSB PDB",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "record",
+        "entity"
+      ]
+    },
+    {
+      "id": "chembl",
+      "name": "ChEMBL",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "record",
+        "mechanism",
+        "target"
+      ]
+    },
+    {
+      "id": "figshare",
+      "name": "figshare",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "record"
+      ]
+    },
+    {
+      "id": "spaceflight_news",
+      "name": "Spaceflight News",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "record"
+      ]
+    },
+    {
+      "id": "nasa_images",
+      "name": "NASA Image and Video Library",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "record"
+      ]
+    },
+    {
+      "id": "pubchem",
+      "name": "PubChem",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "record"
+      ]
+    },
+    {
+      "id": "dictionary",
+      "name": "Free Dictionary",
+      "category": "search",
+      "endpoints": [
+        "word"
+      ]
+    },
+    {
+      "id": "holidays",
+      "name": "Nager.Date Holidays",
+      "category": "search",
+      "endpoints": [
+        "holiday",
+        "next"
+      ]
+    },
+    {
+      "id": "datamuse",
+      "name": "Datamuse",
+      "category": "search",
+      "endpoints": [
+        "related",
+        "rhymes"
+      ]
+    },
+    {
+      "id": "osv",
+      "name": "OSV",
+      "category": "developer",
+      "endpoints": [
+        "vuln",
+        "vulnerabilities",
+        "batch"
+      ]
+    },
+    {
+      "id": "bitbucket",
+      "name": "Bitbucket",
+      "category": "developer",
+      "endpoints": [
+        "repos",
+        "repo"
+      ]
+    },
+    {
+      "id": "pubdev",
+      "name": "pub.dev",
+      "category": "developer",
+      "endpoints": [
+        "search",
+        "package"
+      ]
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "category": "developer",
+      "endpoints": [
+        "llm-models"
+      ]
+    },
+    {
+      "id": "ror",
+      "name": "Research Organization Registry",
+      "category": "search",
+      "endpoints": [
+        "organizations"
+      ]
+    },
+    {
+      "id": "hexpm",
+      "name": "Hex",
+      "category": "developer",
+      "endpoints": [
+        "search",
+        "package"
+      ]
+    },
+    {
+      "id": "epss",
+      "name": "FIRST EPSS",
+      "category": "developer",
+      "endpoints": [
+        "scores"
+      ]
+    },
+    {
+      "id": "biorxiv",
+      "name": "bioRxiv",
+      "category": "search",
+      "endpoints": [
+        "preprints",
+        "preprint"
+      ]
+    },
+    {
+      "id": "defillama",
+      "name": "DefiLlama",
+      "category": "finance",
+      "endpoints": [
+        "protocols",
+        "protocol",
+        "chains",
+        "stablecoins"
+      ]
+    },
+    {
+      "id": "mempool",
+      "name": "mempool.space",
+      "category": "finance",
+      "endpoints": [
+        "blocks",
+        "pools"
+      ]
+    },
+    {
+      "id": "pokeapi",
+      "name": "PokeAPI",
+      "category": "search",
+      "endpoints": [
+        "pokemon",
+        "species"
+      ]
+    },
+    {
+      "id": "wikimedia_commons",
+      "name": "Wikimedia Commons",
+      "category": "search",
+      "endpoints": [
+        "search",
+        "file",
+        "files"
+      ]
+    },
+    {
+      "id": "bilibili",
+      "name": "Bilibili",
+      "category": "video",
+      "endpoints": [
+        "profile",
+        "trending",
+        "search"
+      ]
+    }
+  ]
+}

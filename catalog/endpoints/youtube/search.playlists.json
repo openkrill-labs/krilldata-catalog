@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "youtube/search/playlists",
+  "platform": "youtube",
+  "resource": "search/playlists",
+  "name": "YouTube search playlists",
+  "description": "Playlists on YouTube matching a query, with the owner channel, item count and a few sample videos.",
+  "tier": 1,
+  "freshness": "search",
+  "input": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120,
+        "description": "Search text"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 50,
+        "default": 10,
+        "description": "1-50 playlists, default 10"
+      }
+    },
+    "required": [
+      "query"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:youtube/search/playlists"
+    }
+  ],
+  "price_micro_usd": 3000,
+  "rails": [
+    "x402"
+  ],
+  "legal": {
+    "verdict": "social",
+    "note": "KrillData Social: public data only, nothing behind a login, no media files, no people dossiers or follower graphs; the opt-out list applies. You use the data lawfully and in line with the source platform's terms (https://data.openkrill.app/terms, section 3A). Paid with x402 only."
+  },
+  "status": "social"
+}

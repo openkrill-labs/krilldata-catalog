@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "ensembl/sequence",
+  "platform": "ensembl",
+  "resource": "sequence",
+  "name": "Ensembl sequence",
+  "description": "One Ensembl nucleotide or protein sequence with its molecule type and length.",
+  "tier": 1,
+  "freshness": "post",
+  "input": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "description": "Gene, transcript or protein id, or species:symbol such as mus_musculus:Trp53"
+      }
+    },
+    "required": [
+      "id"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:ensembl/sequence"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

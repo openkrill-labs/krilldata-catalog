@@ -1,0 +1,64 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "osv/batch",
+  "platform": "osv",
+  "resource": "batch",
+  "name": "OSV batch",
+  "description": "Advisories for a batch of packages in one call, each row with summary, severity and fixed versions.",
+  "tier": 5,
+  "freshness": "search",
+  "input": {
+    "type": "object",
+    "properties": {
+      "packages": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 2000,
+        "description": "Comma or space separated package names, at most 20"
+      },
+      "ecosystem": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 40,
+        "default": "npm",
+        "description": "OSV ecosystem for every package, such as npm, PyPI or Maven, default npm"
+      },
+      "version": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 60,
+        "description": "Only advisories that affect this version of each package"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 40,
+        "default": 10,
+        "description": "1-40 advisories hydrated with full detail, default 10"
+      }
+    },
+    "required": [
+      "packages"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:osv/batch"
+    }
+  ],
+  "price_micro_usd": 7500,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "wikipedia/category/members",
+  "platform": "wikipedia",
+  "resource": "category/members",
+  "name": "Wikipedia category members",
+  "description": "The pages, subcategories or files inside one Wikipedia category.",
+  "tier": 1,
+  "freshness": "search",
+  "input": {
+    "type": "object",
+    "properties": {
+      "category": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "description": "Category name, with or without the Category: prefix"
+      },
+      "kind": {
+        "type": "string",
+        "enum": [
+          "page",
+          "subcategory",
+          "file"
+        ],
+        "default": "page",
+        "description": "page, subcategory or file, default page"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 100,
+        "default": 50,
+        "description": "1-100 members, default 50"
+      },
+      "language": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 8,
+        "description": "Wiki language code, default en"
+      }
+    },
+    "required": [
+      "category"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:wikipedia/category/members"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

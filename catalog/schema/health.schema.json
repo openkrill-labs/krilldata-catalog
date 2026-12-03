@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://data.openkrill.app/catalog/schema/health.schema.json",
+  "title": "KrillData provider health",
+  "description": "Measured success rate and latency per provider of every public endpoint, from GET https://data.openkrill.app/v1/utility/health. Rates are 0-1, latencies in ms over successful calls, null before any call. Call volumes are published only as buckets, and real-traffic numbers only once a provider has enough calls.",
+  "type": "object",
+  "required": [
+    "generated_at",
+    "window_days",
+    "method",
+    "endpoints"
+  ],
+  "properties": {
+    "schema": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "window_days": {
+      "type": "integer"
+    },
+    "method": {
+      "type": "string"
+    },
+    "endpoints": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "providers"
+        ],
+        "properties": {
+          "providers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/provider"
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "measured": {
+      "type": "object",
+      "required": [
+        "samples",
+        "success_rate",
+        "p50_ms",
+        "p95_ms"
+      ],
+      "properties": {
+        "samples": {
+          "enum": [
+            "0",
+            "1-9",
+            "10-49",
+            "50-199",
+            "200+",
+            "withheld"
+          ]
+        },
+        "success_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "p50_ms": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "p95_ms": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      }
+    },
+    "provider": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/measured"
+        }
+      ],
+      "required": [
+        "id",
+        "binding",
+        "includes_traffic",
+        "last_24h",
+        "probes",
+        "traffic",
+        "last_ok_day"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "binding": {
+          "type": "string"
+        },
+        "includes_traffic": {
+          "type": "boolean"
+        },
+        "last_24h": {
+          "$ref": "#/$defs/measured"
+        },
+        "probes": {
+          "$ref": "#/$defs/measured"
+        },
+        "traffic": {
+          "$ref": "#/$defs/measured"
+        },
+        "last_ok_day": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      }
+    }
+  }
+}

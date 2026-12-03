@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "defillama/protocols",
+  "platform": "defillama",
+  "resource": "protocols",
+  "name": "DefiLlama protocols",
+  "description": "DeFi protocols ranked by total value locked, with market cap, chain breakdown and one and seven day change.",
+  "tier": 5,
+  "freshness": "analytics",
+  "input": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 100,
+        "description": "Free text matched against protocol names, slugs and symbols"
+      },
+      "chain": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 40,
+        "description": "Only protocols on this chain, such as ethereum or solana"
+      },
+      "category": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 40,
+        "description": "Only this category, such as lending or dexes"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 100,
+        "default": 20,
+        "description": "1-100 protocols, default 20"
+      }
+    }
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:defillama/protocols"
+    }
+  ],
+  "price_micro_usd": 7500,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

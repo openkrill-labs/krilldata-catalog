@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "openfda/search",
+  "platform": "openfda",
+  "resource": "search",
+  "name": "openFDA search",
+  "description": "FDA drug labels whose brand or generic name matches, with maker, route and active ingredients.",
+  "tier": 1,
+  "freshness": "search",
+  "input": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120,
+        "description": "Brand or generic drug name"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 25,
+        "default": 10,
+        "description": "1-25, default 10"
+      }
+    },
+    "required": [
+      "query"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:openfda/search"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

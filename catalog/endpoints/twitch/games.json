@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "twitch/games",
+  "platform": "twitch",
+  "resource": "games",
+  "name": "Twitch games",
+  "description": "Live categories Twitch ranks by concurrent viewers, with box art.",
+  "tier": 1,
+  "freshness": "analytics",
+  "input": {
+    "type": "object",
+    "properties": {
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 100,
+        "default": 20,
+        "description": "1-100, default 20"
+      }
+    }
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:twitch/games"
+    }
+  ],
+  "price_micro_usd": 3000,
+  "rails": [
+    "x402"
+  ],
+  "legal": {
+    "verdict": "social",
+    "note": "KrillData Social: public data only, nothing behind a login, no media files, no people dossiers or follower graphs; the opt-out list applies. You use the data lawfully and in line with the source platform's terms (https://data.openkrill.app/terms, section 3A). Paid with x402 only."
+  },
+  "status": "social"
+}

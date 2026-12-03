@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://data.openkrill.app/catalog/schema/unified-response.schema.json",
+  "title": "KrillData unified response data",
+  "description": "The `data` of every successful KrillData call: resources[] in one shape across platforms. Platform-specific fields live in extras.",
+  "type": "object",
+  "required": ["resources", "metadata"],
+  "properties": {
+    "resources": { "type": "array", "items": { "$ref": "#/$defs/resource" } },
+    "author": { "$ref": "#/$defs/author" },
+    "engagement": { "$ref": "#/$defs/engagement" },
+    "metadata": { "$ref": "#/$defs/metadata" }
+  },
+  "$defs": {
+    "nstr": { "type": ["string", "null"] },
+    "nnum": { "type": ["number", "null"] },
+    "author": {
+      "type": "object",
+      "properties": {
+        "id": { "$ref": "#/$defs/nstr" }, "username": { "$ref": "#/$defs/nstr" }, "display_name": { "$ref": "#/$defs/nstr" },
+        "url": { "$ref": "#/$defs/nstr" }, "avatar_url": { "$ref": "#/$defs/nstr" }, "followers": { "$ref": "#/$defs/nnum" },
+        "verified": { "type": ["boolean", "null"] }
+      }
+    },
+    "engagement": {
+      "type": "object",
+      "properties": {
+        "likes": { "$ref": "#/$defs/nnum" }, "comments": { "$ref": "#/$defs/nnum" }, "shares": { "$ref": "#/$defs/nnum" },
+        "views": { "$ref": "#/$defs/nnum" }, "engagement_rate": { "$ref": "#/$defs/nnum" }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["fetched_at", "platform", "endpoint"],
+      "properties": {
+        "language": { "$ref": "#/$defs/nstr" }, "content_category": { "$ref": "#/$defs/nstr" }, "created_at": { "$ref": "#/$defs/nstr" },
+        "source_url": { "$ref": "#/$defs/nstr" }, "fetched_at": { "type": "string" }, "platform": { "type": "string" }, "endpoint": { "type": "string" }
+      }
+    },
+    "resource": {
+      "type": "object",
+      "required": ["resource", "id", "title", "text", "url", "author", "engagement", "metadata", "extras"],
+      "properties": {
+        "resource": { "type": "string" }, "id": { "$ref": "#/$defs/nstr" }, "title": { "$ref": "#/$defs/nstr" }, "text": { "$ref": "#/$defs/nstr" },
+        "url": { "$ref": "#/$defs/nstr" }, "author": { "$ref": "#/$defs/author" }, "engagement": { "$ref": "#/$defs/engagement" },
+        "metadata": { "$ref": "#/$defs/metadata" }, "extras": { "type": "object" }
+      }
+    }
+  }
+}

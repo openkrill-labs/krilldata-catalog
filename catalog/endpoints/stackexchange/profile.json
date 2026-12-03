@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "stackexchange/profile",
+  "platform": "stackexchange",
+  "resource": "profile",
+  "name": "Stack Exchange profile",
+  "description": "A Stack Overflow user by id or display name: reputation, badge counts, location, about text and join date.",
+  "tier": 1,
+  "freshness": "profile",
+  "input": {
+    "type": "object",
+    "properties": {
+      "handle": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 64,
+        "pattern": "^[\\w.-]+(@[\\w.-]+)?$",
+        "description": "Account handle"
+      }
+    },
+    "required": [
+      "handle"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:stackexchange/profile"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

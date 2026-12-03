@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "pubmed/paper",
+  "platform": "pubmed",
+  "resource": "paper",
+  "name": "PubMed paper",
+  "description": "One PubMed paper with its authors, abstract, categories, links and any curated summary or linked artifacts.",
+  "tier": 1,
+  "freshness": "post",
+  "input": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 6,
+        "maxLength": 40,
+        "description": "arXiv id, such as 1706.03762"
+      }
+    },
+    "required": [
+      "id"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:pubmed/paper"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

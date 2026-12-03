@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "bluesky/feed-generator",
+  "platform": "bluesky",
+  "resource": "feed-generator",
+  "name": "Bluesky feed generator",
+  "description": "One custom Bluesky feed: its publisher, description, likes, and whether the ranking service still serves it.",
+  "tier": 1,
+  "freshness": "profile",
+  "input": {
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 400,
+        "pattern": "^(at:\\/\\/|https?:\\/\\/)",
+        "x-pattern-message": "expected an http(s) URL or an at:// uri",
+        "description": "Feed URL or at:// feed generator uri"
+      }
+    },
+    "required": [
+      "url"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:bluesky/feed-generator"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

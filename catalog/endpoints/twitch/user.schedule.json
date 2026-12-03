@@ -1,0 +1,43 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "twitch/user/schedule",
+  "platform": "twitch",
+  "resource": "user/schedule",
+  "name": "Twitch user schedule",
+  "description": "The Twitch stream schedule a channel publishes, with start and end times.",
+  "tier": 1,
+  "freshness": "profile",
+  "input": {
+    "type": "object",
+    "properties": {
+      "handle": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 64,
+        "pattern": "^[\\w.-]+$",
+        "description": "Channel login"
+      }
+    },
+    "required": [
+      "handle"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:twitch/user/schedule"
+    }
+  ],
+  "price_micro_usd": 3000,
+  "rails": [
+    "x402"
+  ],
+  "legal": {
+    "verdict": "social",
+    "note": "KrillData Social: public data only, nothing behind a login, no media files, no people dossiers or follower graphs; the opt-out list applies. You use the data lawfully and in line with the source platform's terms (https://data.openkrill.app/terms, section 3A). Paid with x402 only."
+  },
+  "status": "social"
+}

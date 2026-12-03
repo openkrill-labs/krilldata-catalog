@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "holidays/next",
+  "platform": "holidays",
+  "resource": "next",
+  "name": "Nager.Date Holidays next",
+  "description": "Upcoming public Nager.Date Holidays for one country, starting from today, with local name and holiday type.",
+  "tier": 1,
+  "freshness": "analytics",
+  "input": {
+    "type": "object",
+    "properties": {
+      "country": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 2,
+        "description": "Two-letter country code, such as VN"
+      }
+    },
+    "required": [
+      "country"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:holidays/next"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

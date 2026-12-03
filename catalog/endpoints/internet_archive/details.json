@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "internet_archive/details",
+  "platform": "internet_archive",
+  "resource": "details",
+  "name": "Internet Archive details",
+  "description": "One Internet Archive item with its file list, collections and reader reviews.",
+  "tier": 1,
+  "freshness": "post",
+  "input": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "description": "Item identifier or details url"
+      },
+      "files": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 50,
+        "default": 20,
+        "description": "0-50 files listed, default 20"
+      }
+    },
+    "required": [
+      "id"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:internet_archive/details"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

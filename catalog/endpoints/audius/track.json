@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "audius/track",
+  "platform": "audius",
+  "resource": "track",
+  "name": "Audius track",
+  "description": "One Audius track by id: plays, favourites, reposts, duration, genre, mood and licence.",
+  "tier": 1,
+  "freshness": "post",
+  "input": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "description": "Audius track id from a search hit, such as 95wro"
+      }
+    },
+    "required": [
+      "id"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:audius/track"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

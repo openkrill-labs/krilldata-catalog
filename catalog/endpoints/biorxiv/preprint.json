@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "biorxiv/preprint",
+  "platform": "biorxiv",
+  "resource": "preprint",
+  "name": "bioRxiv preprint",
+  "description": "One preprint: abstract, version, category, licence, corresponding author, institution and journal DOI.",
+  "tier": 1,
+  "freshness": "profile",
+  "input": {
+    "type": "object",
+    "properties": {
+      "doi": {
+        "type": "string",
+        "minLength": 6,
+        "maxLength": 160,
+        "description": "bioRxiv or medRxiv DOI such as 10.1101/2025.01.01.631024"
+      },
+      "server": {
+        "type": "string",
+        "enum": [
+          "biorxiv",
+          "medrxiv"
+        ],
+        "default": "biorxiv",
+        "description": "biorxiv or medrxiv, default biorxiv"
+      }
+    },
+    "required": [
+      "doi"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:biorxiv/preprint"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

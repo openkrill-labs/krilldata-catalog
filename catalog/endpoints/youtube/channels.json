@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "youtube/channels",
+  "platform": "youtube",
+  "resource": "channels",
+  "name": "YouTube channels",
+  "description": "Channels matching a query, with handle, subscribers, video count and description.",
+  "tier": 1,
+  "freshness": "search",
+  "input": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120,
+        "description": "Channel search text"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 50,
+        "default": 10,
+        "description": "1-50 channels, default 10"
+      }
+    },
+    "required": [
+      "query"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:youtube/channels"
+    }
+  ],
+  "price_micro_usd": 3000,
+  "rails": [
+    "x402"
+  ],
+  "legal": {
+    "verdict": "social",
+    "note": "KrillData Social: public data only, nothing behind a login, no media files, no people dossiers or follower graphs; the opt-out list applies. You use the data lawfully and in line with the source platform's terms (https://data.openkrill.app/terms, section 3A). Paid with x402 only."
+  },
+  "status": "social"
+}

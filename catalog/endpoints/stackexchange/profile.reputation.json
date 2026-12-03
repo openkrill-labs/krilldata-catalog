@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "stackexchange/profile/reputation",
+  "platform": "stackexchange",
+  "resource": "profile/reputation",
+  "name": "Stack Exchange profile reputation",
+  "description": "Recent reputation changes for one Stack Exchange user, newest first, with the post that earned them.",
+  "tier": 5,
+  "freshness": "profile",
+  "input": {
+    "type": "object",
+    "properties": {
+      "handle": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 64,
+        "pattern": "^[\\w.-]+(@[\\w.-]+)?$",
+        "description": "User id or display name"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 100,
+        "default": 20,
+        "description": "1-100 events, default 20"
+      }
+    },
+    "required": [
+      "handle"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:stackexchange/profile/reputation"
+    }
+  ],
+  "price_micro_usd": 7500,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "finance/frames",
+  "platform": "finance",
+  "resource": "frames",
+  "name": "Finance frames",
+  "description": "One SEC XBRL tag across every filer for a calendar period, largest value first.",
+  "tier": 5,
+  "freshness": "analytics",
+  "input": {
+    "type": "object",
+    "properties": {
+      "tag": {
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 80,
+        "description": "us-gaap tag, such as Revenues"
+      },
+      "period": {
+        "type": "string",
+        "minLength": 6,
+        "maxLength": 12,
+        "default": "CY2024Q4I",
+        "description": "Calendar frame, such as CY2024Q4I or CY2024, default CY2024Q4I"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 40,
+        "default": 10,
+        "description": "1-40 companies, default 10"
+      }
+    },
+    "required": [
+      "tag"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:finance/frames"
+    }
+  ],
+  "price_micro_usd": 7500,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

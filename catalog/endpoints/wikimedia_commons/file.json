@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "wikimedia_commons/file",
+  "platform": "wikimedia_commons",
+  "resource": "file",
+  "name": "Wikimedia Commons file",
+  "description": "One Wikimedia Commons file: original and thumb url, size, mime, uploader, licence and categories.",
+  "tier": 1,
+  "freshness": "post",
+  "input": {
+    "type": "object",
+    "properties": {
+      "file": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 240,
+        "description": "Commons file name such as FullMoon2010.jpg, with or without the File: prefix"
+      }
+    },
+    "required": [
+      "file"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:wikimedia_commons/file"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

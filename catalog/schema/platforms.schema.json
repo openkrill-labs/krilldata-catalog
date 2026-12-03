@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://data.openkrill.app/catalog/schema/platforms.schema.json",
+  "title": "KrillData platforms",
+  "description": "Every platform in catalog order, with its endpoint resources in order. pinned lists endpoints the route table puts first.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["platforms"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "pinned": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "category", "endpoints"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "name": { "type": "string", "minLength": 1 },
+          "category": { "enum": ["social", "video", "commerce", "search", "finance", "developer"] },
+          "endpoints": { "type": "array", "items": { "type": "string" }, "uniqueItems": true }
+        }
+      }
+    }
+  }
+}

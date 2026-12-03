@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "finance/fundamentals",
+  "platform": "finance",
+  "resource": "fundamentals",
+  "name": "Finance fundamentals",
+  "description": "Latest annual fundamentals from SEC XBRL: revenue, income, EPS, assets, liabilities and equity.",
+  "tier": 5,
+  "freshness": "profile",
+  "input": {
+    "type": "object",
+    "properties": {
+      "symbol": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 16,
+        "description": "US ticker symbol, such as AAPL"
+      }
+    },
+    "required": [
+      "symbol"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:finance/fundamentals"
+    }
+  ],
+  "price_micro_usd": 7500,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

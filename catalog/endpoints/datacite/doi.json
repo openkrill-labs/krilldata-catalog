@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "datacite/doi",
+  "platform": "datacite",
+  "resource": "doi",
+  "name": "DataCite doi",
+  "description": "One DataCite scholarly work: title, authors, venue, publication date, license and citation count.",
+  "tier": 1,
+  "freshness": "post",
+  "input": {
+    "type": "object",
+    "properties": {
+      "doi": {
+        "type": "string",
+        "minLength": 4,
+        "maxLength": 300,
+        "description": "DOI such as 10.1038/nature14539, or a doi.org link"
+      }
+    },
+    "required": [
+      "doi"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:datacite/doi"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

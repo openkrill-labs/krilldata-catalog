@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "youtube/hashtag",
+  "platform": "youtube",
+  "resource": "hashtag",
+  "name": "YouTube hashtag",
+  "description": "Posts under a YouTube hashtag.",
+  "tier": 1,
+  "freshness": "search",
+  "input": {
+    "type": "object",
+    "properties": {
+      "tag": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80,
+        "description": "Hashtag, without #"
+      }
+    },
+    "required": [
+      "tag"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:youtube/hashtag"
+    }
+  ],
+  "price_micro_usd": 3000,
+  "rails": [
+    "x402"
+  ],
+  "legal": {
+    "verdict": "social",
+    "note": "KrillData Social: public data only, nothing behind a login, no media files, no people dossiers or follower graphs; the opt-out list applies. You use the data lawfully and in line with the source platform's terms (https://data.openkrill.app/terms, section 3A). Paid with x402 only."
+  },
+  "status": "social"
+}

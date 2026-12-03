@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "holidays/holiday",
+  "platform": "holidays",
+  "resource": "holiday",
+  "name": "Nager.Date Holidays holiday",
+  "description": "Every public Nager.Date Holidays for one country and year, with local name, scope and holiday type.",
+  "tier": 1,
+  "freshness": "analytics",
+  "input": {
+    "type": "object",
+    "properties": {
+      "country": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 2,
+        "description": "Two-letter country code, such as VN"
+      },
+      "year": {
+        "type": "integer",
+        "minimum": 1970,
+        "maximum": 2100,
+        "description": "Year between 1970 and 2100"
+      }
+    },
+    "required": [
+      "country",
+      "year"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:holidays/holiday"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

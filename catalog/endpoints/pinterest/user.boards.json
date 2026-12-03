@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "pinterest/user/boards",
+  "platform": "pinterest",
+  "resource": "user/boards",
+  "name": "Pinterest user boards",
+  "description": "The Pinterest boards an account owns, with pin counts, followers and privacy.",
+  "tier": 5,
+  "freshness": "profile",
+  "input": {
+    "type": "object",
+    "properties": {
+      "handle": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 64,
+        "pattern": "^[\\w.-]+(@[\\w.-]+)?$",
+        "description": "Account name"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 100,
+        "default": 20,
+        "description": "1-100 boards, default 20"
+      }
+    },
+    "required": [
+      "handle"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:pinterest/user/boards"
+    }
+  ],
+  "price_micro_usd": 3000,
+  "rails": [
+    "x402"
+  ],
+  "legal": {
+    "verdict": "social",
+    "note": "KrillData Social: public data only, nothing behind a login, no media files, no people dossiers or follower graphs; the opt-out list applies. You use the data lawfully and in line with the source platform's terms (https://data.openkrill.app/terms, section 3A). Paid with x402 only."
+  },
+  "status": "social"
+}

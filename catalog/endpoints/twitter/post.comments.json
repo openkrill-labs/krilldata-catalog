@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "twitter/post/comments",
+  "platform": "twitter",
+  "resource": "post/comments",
+  "name": "X post comments",
+  "description": "Comments on one X post, replies included.",
+  "tier": 1,
+  "freshness": "comments",
+  "input": {
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string",
+        "format": "uri",
+        "description": "Post URL"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 100,
+        "default": 20,
+        "description": "1-100, default 20"
+      }
+    },
+    "required": [
+      "url"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:twitter/post/comments"
+    }
+  ],
+  "price_micro_usd": 3000,
+  "rails": [
+    "x402"
+  ],
+  "legal": {
+    "verdict": "social",
+    "note": "KrillData Social: public data only, nothing behind a login, no media files, no people dossiers or follower graphs; the opt-out list applies. You use the data lawfully and in line with the source platform's terms (https://data.openkrill.app/terms, section 3A). Paid with x402 only."
+  },
+  "status": "social"
+}

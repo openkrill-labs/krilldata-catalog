@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "google_play/app-info",
+  "platform": "google_play",
+  "resource": "app-info",
+  "name": "Google Play app info",
+  "description": "One Google Play listing: developer, score, installs, version, price and category.",
+  "tier": 1,
+  "freshness": "profile",
+  "input": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 300,
+        "description": "Package id such as com.spotify.music, or a store URL carrying id="
+      },
+      "country": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 2,
+        "default": "us",
+        "description": "Two-letter storefront, default us"
+      },
+      "language": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 5,
+        "default": "en",
+        "description": "Language code, default en"
+      }
+    },
+    "required": [
+      "id"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:google_play/app-info"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

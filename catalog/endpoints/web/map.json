@@ -1,0 +1,62 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "web/map",
+  "platform": "web",
+  "resource": "map",
+  "name": "Web map",
+  "description": "URL inventory for a site: page links plus the sitemap entries robots.txt declares.",
+  "tier": 1,
+  "freshness": "post",
+  "input": {
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string",
+        "minLength": 4,
+        "description": "Site URL to inventory"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 500,
+        "default": 100,
+        "description": "1-500 URLs, default 100"
+      },
+      "same_host": {
+        "type": "boolean",
+        "default": true,
+        "x-flag": true,
+        "description": "Keep only URLs on the seed host, default true"
+      },
+      "sitemaps": {
+        "type": "boolean",
+        "default": true,
+        "x-flag": true,
+        "description": "Also read the sitemaps declared in robots.txt, default true"
+      }
+    },
+    "required": [
+      "url"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:web/map"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

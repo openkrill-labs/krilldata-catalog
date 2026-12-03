@@ -1,0 +1,77 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "youtube/search/advanced",
+  "platform": "youtube",
+  "resource": "search/advanced",
+  "name": "YouTube search advanced",
+  "description": "Videos on YouTube for one query with the result filters set: view sort, upload window and duration band.",
+  "tier": 1,
+  "freshness": "search",
+  "input": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120,
+        "description": "Search text"
+      },
+      "sort": {
+        "type": "string",
+        "enum": [
+          "relevance",
+          "views"
+        ],
+        "description": "relevance or views"
+      },
+      "upload": {
+        "type": "string",
+        "enum": [
+          "hour",
+          "today",
+          "week",
+          "month",
+          "year"
+        ],
+        "description": "hour, today, week, month or year"
+      },
+      "duration": {
+        "type": "string",
+        "enum": [
+          "short",
+          "medium",
+          "long"
+        ],
+        "description": "short (under 3 minutes), medium (3-20 minutes) or long (over 20 minutes)"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 50,
+        "default": 10,
+        "description": "1-50 videos, default 10"
+      }
+    },
+    "required": [
+      "query"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:youtube/search/advanced"
+    }
+  ],
+  "price_micro_usd": 3000,
+  "rails": [
+    "x402"
+  ],
+  "legal": {
+    "verdict": "social",
+    "note": "KrillData Social: public data only, nothing behind a login, no media files, no people dossiers or follower graphs; the opt-out list applies. You use the data lawfully and in line with the source platform's terms (https://data.openkrill.app/terms, section 3A). Paid with x402 only."
+  },
+  "status": "social"
+}

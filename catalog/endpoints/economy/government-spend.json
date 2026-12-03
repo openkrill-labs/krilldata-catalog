@@ -1,0 +1,59 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "economy/government-spend",
+  "platform": "economy",
+  "resource": "government-spend",
+  "name": "Economy government spend",
+  "description": "General government final consumption expenditure by country and year, in current US dollars.",
+  "tier": 1,
+  "freshness": "analytics",
+  "input": {
+    "type": "object",
+    "properties": {
+      "country": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 3
+          },
+          {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 2
+          }
+        ],
+        "description": "ISO country code, for example VN"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 100,
+        "description": "1-100, default 10"
+      }
+    },
+    "required": [
+      "country"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:economy/government-spend"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

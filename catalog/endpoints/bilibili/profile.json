@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "bilibili/profile",
+  "platform": "bilibili",
+  "resource": "profile",
+  "name": "Bilibili profile",
+  "description": "One public Bilibili user card: name, bio, followers, likes and video count.",
+  "tier": 1,
+  "freshness": "profile",
+  "input": {
+    "type": "object",
+    "properties": {
+      "handle": {
+        "type": "string",
+        "pattern": "^\\d{1,18}$",
+        "x-pattern-message": "a Bilibili user id (mid) is digits",
+        "description": "Bilibili user id (mid), such as 2"
+      }
+    },
+    "required": [
+      "handle"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:bilibili/profile"
+    }
+  ],
+  "price_micro_usd": 3000,
+  "rails": [
+    "x402"
+  ],
+  "legal": {
+    "verdict": "social",
+    "note": "KrillData Social: public data only, nothing behind a login, no media files, no people dossiers or follower graphs; the opt-out list applies. You use the data lawfully and in line with the source platform's terms (https://data.openkrill.app/terms, section 3A). Paid with x402 only."
+  },
+  "status": "social"
+}

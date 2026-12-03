@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "defillama/protocol",
+  "platform": "defillama",
+  "resource": "protocol",
+  "name": "DefiLlama protocol",
+  "description": "One DeFi protocol: current TVL, per-chain breakdown, growth since listing, treasury, raises and hacks.",
+  "tier": 5,
+  "freshness": "analytics",
+  "input": {
+    "type": "object",
+    "properties": {
+      "slug": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 80,
+        "description": "DefiLlama protocol slug such as aave"
+      }
+    },
+    "required": [
+      "slug"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:defillama/protocol"
+    }
+  ],
+  "price_micro_usd": 7500,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

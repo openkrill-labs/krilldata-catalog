@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "wikipedia/page/categories",
+  "platform": "wikipedia",
+  "resource": "page/categories",
+  "name": "Wikipedia page categories",
+  "description": "The Wikipedia categories one article belongs to, with how many pages each category holds.",
+  "tier": 1,
+  "freshness": "search",
+  "input": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Article title, spaces or underscores"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 50,
+        "default": 50,
+        "description": "1-50 categories, default 50"
+      },
+      "language": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 8,
+        "description": "Wiki language code, default en"
+      }
+    },
+    "required": [
+      "title"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:wikipedia/page/categories"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

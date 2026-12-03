@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "defillama/stablecoins",
+  "platform": "defillama",
+  "resource": "stablecoins",
+  "name": "DefiLlama stablecoins",
+  "description": "Stablecoins ranked by circulating value: peg, mechanism, price, weekly change and the chains they run on.",
+  "tier": 5,
+  "freshness": "analytics",
+  "input": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 60,
+        "description": "Stablecoin name or exact symbol, such as tether or USDC"
+      },
+      "peg": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 12,
+        "description": "Peg unit filter, such as usd, eur or gold"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 200,
+        "default": 20,
+        "description": "1-200 stablecoins, default 20"
+      }
+    }
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:defillama/stablecoins"
+    }
+  ],
+  "price_micro_usd": 7500,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

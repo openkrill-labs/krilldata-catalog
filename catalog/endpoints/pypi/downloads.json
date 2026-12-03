@@ -1,0 +1,63 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "pypi/downloads",
+  "platform": "pypi",
+  "resource": "downloads",
+  "name": "PyPI downloads",
+  "description": "Download counts for one PyPI package, as a total or a per-day series.",
+  "tier": 1,
+  "freshness": "analytics",
+  "input": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200,
+        "description": "Package name, such as requests or better-sqlite3"
+      },
+      "period": {
+        "type": "string",
+        "enum": [
+          "day",
+          "week",
+          "month"
+        ],
+        "default": "week",
+        "description": "day, week or month, default week"
+      },
+      "series": {
+        "type": "string",
+        "enum": [
+          "true",
+          "false"
+        ],
+        "default": "false",
+        "description": "true returns one row per day instead of a total"
+      }
+    },
+    "required": [
+      "name"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:pypi/downloads"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

@@ -1,0 +1,63 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "web/crawl",
+  "platform": "web",
+  "resource": "crawl",
+  "name": "Web crawl",
+  "description": "Breadth-first crawl from a seed URL that reads robots.txt and reports each page it visited.",
+  "tier": 5,
+  "freshness": "post",
+  "input": {
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string",
+        "minLength": 4,
+        "description": "Seed URL"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 25,
+        "default": 10,
+        "description": "1-25 pages, default 10"
+      },
+      "depth": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 3,
+        "default": 2,
+        "description": "1-3 link hops, default 2"
+      },
+      "same_host": {
+        "type": "boolean",
+        "default": true,
+        "x-flag": true,
+        "description": "Stay on the seed host, default true"
+      }
+    },
+    "required": [
+      "url"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:web/crawl"
+    }
+  ],
+  "price_micro_usd": 7500,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

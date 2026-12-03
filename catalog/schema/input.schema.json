@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://data.openkrill.app/catalog/schema/input.schema.json",
+  "title": "KrillData endpoint input",
+  "description": "The params one endpoint takes, as a small subset of JSON Schema. Query strings arrive as text, so integers, numbers and booleans are coerced from strings. An x-flag boolean is true only for true, \"true\" or \"1\". x-pattern-message is the error text for a failed pattern, x-pattern-flags the RegExp flags (only u is used), x-trim trims a string before its length checks.",
+  "type": "object",
+  "required": ["type", "properties"],
+  "additionalProperties": false,
+  "properties": {
+    "type": { "const": "object" },
+    "properties": {
+      "type": "object",
+      "propertyNames": { "pattern": "^[a-z][a-z0-9_]*$" },
+      "additionalProperties": { "$ref": "#/$defs/property" }
+    },
+    "required": { "type": "array", "items": { "type": "string" }, "uniqueItems": true }
+  },
+  "$defs": {
+    "string": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": { "const": "string" },
+        "enum": { "type": "array", "items": { "type": "string" }, "minItems": 1, "uniqueItems": true },
+        "format": { "const": "uri" },
+        "minLength": { "type": "integer", "minimum": 0 },
+        "maxLength": { "type": "integer", "minimum": 1 },
+        "pattern": { "type": "string" },
+        "x-pattern-flags": { "enum": ["u"] },
+        "x-pattern-message": { "type": "string" },
+        "x-trim": { "const": true }
+      }
+    },
+    "property": {
+      "type": "object",
+      "required": ["description"],
+      "properties": {
+        "description": { "type": "string", "minLength": 1 },
+        "default": {}
+      },
+      "oneOf": [
+        {
+          "allOf": [{ "$ref": "#/$defs/string" }],
+          "unevaluatedProperties": false,
+          "properties": { "description": true, "default": { "type": "string" } }
+        },
+        {
+          "required": ["anyOf"],
+          "properties": {
+            "anyOf": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/string", "unevaluatedProperties": false } },
+            "description": true,
+            "default": { "type": "string" }
+          },
+          "additionalProperties": false
+        },
+        {
+          "required": ["type"],
+          "additionalProperties": false,
+          "properties": {
+            "type": { "enum": ["integer", "number"] },
+            "minimum": { "type": "number" },
+            "exclusiveMinimum": { "type": "number" },
+            "maximum": { "type": "number" },
+            "exclusiveMaximum": { "type": "number" },
+            "default": { "type": "number" },
+            "description": true
+          }
+        },
+        {
+          "required": ["type"],
+          "additionalProperties": false,
+          "properties": {
+            "type": { "const": "boolean" },
+            "x-flag": { "const": true },
+            "default": { "type": "boolean" },
+            "description": true
+          }
+        }
+      ]
+    }
+  }
+}

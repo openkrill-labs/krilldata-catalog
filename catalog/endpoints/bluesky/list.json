@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "bluesky/list",
+  "platform": "bluesky",
+  "resource": "list",
+  "name": "Bluesky list",
+  "description": "One Bluesky list and its member accounts, with the list purpose and total size.",
+  "tier": 5,
+  "freshness": "profile",
+  "input": {
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 400,
+        "pattern": "^(at:\\/\\/|https?:\\/\\/)",
+        "x-pattern-message": "expected an http(s) URL or an at:// uri",
+        "description": "List URL or at:// list uri"
+      },
+      "limit": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 100,
+        "default": 20,
+        "description": "1-100 members, default 20"
+      }
+    },
+    "required": [
+      "url"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:bluesky/list"
+    }
+  ],
+  "price_micro_usd": 7500,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}

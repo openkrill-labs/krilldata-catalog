@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schema/endpoint.schema.json",
+  "id": "web/text",
+  "platform": "web",
+  "resource": "text",
+  "name": "Web text",
+  "description": "Readable text extracted from a web page, scripts and navigation removed.",
+  "tier": 1,
+  "freshness": "search",
+  "input": {
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string",
+        "minLength": 4,
+        "description": "Public page URL"
+      },
+      "max_chars": {
+        "type": "integer",
+        "minimum": 200,
+        "maximum": 20000,
+        "description": "200-20000, default 4000"
+      }
+    },
+    "required": [
+      "url"
+    ]
+  },
+  "output": {
+    "$ref": "../../schema/unified-response.schema.json"
+  },
+  "providers": [
+    {
+      "id": "krilldata",
+      "binding": "own:web/text"
+    }
+  ],
+  "price_micro_usd": 2000,
+  "rails": [
+    "card",
+    "grant",
+    "x402"
+  ],
+  "legal": {
+    "verdict": "clean",
+    "note": "Cleared by KrillData's 2026-11-30 legal and terms audit: the source's terms and licence allow us to serve it."
+  },
+  "status": "listed"
+}
