@@ -76,12 +76,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 346,
-          "p95_ms": 408,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 334,
+          "p95_ms": 398,
           "probes": {
-            "p50_ms": 346,
-            "p95_ms": 408,
+            "p50_ms": 334,
+            "p95_ms": 398,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -140,12 +140,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 52,
-          "p95_ms": 65,
+          "p95_ms": 58,
           "probes": {
             "p50_ms": 52,
-            "p95_ms": 65,
+            "p95_ms": 58,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -204,12 +204,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 614,
-          "p95_ms": 1058,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 603,
+          "p95_ms": 1025,
           "probes": {
-            "p50_ms": 614,
-            "p95_ms": 1058,
+            "p50_ms": 603,
+            "p95_ms": 1025,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -332,12 +332,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 1000,
-          "p95_ms": 3234,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 633,
+          "p95_ms": 3117,
           "probes": {
-            "p50_ms": 1000,
-            "p95_ms": 3234,
+            "p50_ms": 633,
+            "p95_ms": 3117,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -396,7 +396,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 63,
           "p95_ms": 312,
           "probes": {
@@ -428,12 +428,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 192,
-          "p95_ms": 214,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 191,
+          "p95_ms": 213,
           "probes": {
-            "p50_ms": 192,
-            "p95_ms": 214,
+            "p50_ms": 191,
+            "p95_ms": 213,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -492,12 +492,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 63,
-          "p95_ms": 102,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 56,
+          "p95_ms": 100,
           "probes": {
-            "p50_ms": 63,
-            "p95_ms": 102,
+            "p50_ms": 56,
+            "p95_ms": 100,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -556,7 +556,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 184,
           "p95_ms": 315,
           "probes": {
@@ -812,12 +812,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 358,
-          "p95_ms": 396,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 356,
+          "p95_ms": 391,
           "probes": {
-            "p50_ms": 358,
-            "p95_ms": 396,
+            "p50_ms": 356,
+            "p95_ms": 391,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -844,12 +844,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 375,
-          "p95_ms": 451,
+          "p95_ms": 1069,
           "probes": {
             "p50_ms": 375,
-            "p95_ms": 451,
+            "p95_ms": 1069,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -908,11 +908,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 752,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 599,
           "p95_ms": 2678,
           "probes": {
-            "p50_ms": 752,
+            "p50_ms": 599,
             "p95_ms": 2678,
             "samples": "1-9",
             "success_rate": 1
@@ -972,11 +972,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 914,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 789,
           "p95_ms": 2296,
           "probes": {
-            "p50_ms": 914,
+            "p50_ms": 789,
             "p95_ms": 2296,
             "samples": "1-9",
             "success_rate": 1
@@ -1036,11 +1036,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 109,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 92,
           "p95_ms": 1219,
           "probes": {
-            "p50_ms": 109,
+            "p50_ms": 92,
             "p95_ms": 1219,
             "samples": "1-9",
             "success_rate": 1
@@ -1100,12 +1100,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 68,
-          "p95_ms": 87,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 61,
+          "p95_ms": 79,
           "probes": {
-            "p50_ms": 68,
-            "p95_ms": 87,
+            "p50_ms": 61,
+            "p95_ms": 79,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -1228,11 +1228,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 385,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 368,
           "p95_ms": 1543,
           "probes": {
-            "p50_ms": 385,
+            "p50_ms": 368,
             "p95_ms": 1543,
             "samples": "1-9",
             "success_rate": 1
@@ -1260,7 +1260,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 1353,
           "p95_ms": 2553,
           "probes": {
@@ -1356,11 +1356,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 959,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 955,
           "p95_ms": 1007,
           "probes": {
-            "p50_ms": 959,
+            "p50_ms": 955,
             "p95_ms": 1007,
             "samples": "1-9",
             "success_rate": 1
@@ -1388,11 +1388,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 479,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 473,
           "p95_ms": 502,
           "probes": {
-            "p50_ms": 479,
+            "p50_ms": 473,
             "p95_ms": 502,
             "samples": "1-9",
             "success_rate": 1
@@ -1452,12 +1452,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 142,
-          "p95_ms": 308,
+          "p95_ms": 198,
           "probes": {
             "p50_ms": 142,
-            "p95_ms": 308,
+            "p95_ms": 198,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -1516,17 +1516,17 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 1218,
-          "p95_ms": 6183,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 1301,
+          "p95_ms": 6772,
           "probes": {
-            "p50_ms": 1218,
-            "p95_ms": 6183,
+            "p50_ms": 1301,
+            "p95_ms": 6772,
             "samples": "1-9",
-            "success_rate": 0.857
+            "success_rate": 1
           },
           "samples": "1-9",
-          "success_rate": 0.857,
+          "success_rate": 1,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -1708,12 +1708,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 286,
-          "p95_ms": 329,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 284,
+          "p95_ms": 317,
           "probes": {
-            "p50_ms": 286,
-            "p95_ms": 329,
+            "p50_ms": 284,
+            "p95_ms": 317,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -1804,7 +1804,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 340,
           "p95_ms": 436,
           "probes": {
@@ -1836,7 +1836,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 389,
           "p95_ms": 2621,
           "probes": {
@@ -1868,11 +1868,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 116,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 121,
           "p95_ms": 130,
           "probes": {
-            "p50_ms": 116,
+            "p50_ms": 121,
             "p95_ms": 130,
             "samples": "1-9",
             "success_rate": 1
@@ -1900,7 +1900,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 420,
           "p95_ms": 7014,
           "probes": {
@@ -1928,12 +1928,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 346,
-          "p95_ms": 408,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 334,
+          "p95_ms": 398,
           "probes": {
-            "p50_ms": 346,
-            "p95_ms": 408,
+            "p50_ms": 334,
+            "p95_ms": 398,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -1960,7 +1960,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 143,
           "p95_ms": 190,
           "probes": {
@@ -1992,12 +1992,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 1579,
-          "p95_ms": 6603,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 1688,
+          "p95_ms": 6650,
           "probes": {
-            "p50_ms": 1579,
-            "p95_ms": 6603,
+            "p50_ms": 1688,
+            "p95_ms": 6650,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -2024,11 +2024,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 74,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 65,
           "p95_ms": 637,
           "probes": {
-            "p50_ms": 74,
+            "p50_ms": 65,
             "p95_ms": 637,
             "samples": "1-9",
             "success_rate": 1
@@ -2056,12 +2056,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 106,
-          "p95_ms": 730,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 117,
+          "p95_ms": 2665,
           "probes": {
-            "p50_ms": 106,
-            "p95_ms": 730,
+            "p50_ms": 117,
+            "p95_ms": 2665,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -2088,7 +2088,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 130,
           "p95_ms": 6934,
           "probes": {
@@ -2120,12 +2120,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 93,
-          "p95_ms": 826,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 121,
+          "p95_ms": 976,
           "probes": {
-            "p50_ms": 93,
-            "p95_ms": 826,
+            "p50_ms": 121,
+            "p95_ms": 976,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -2152,12 +2152,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 167,
-          "p95_ms": 320,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 163,
+          "p95_ms": 174,
           "probes": {
-            "p50_ms": 167,
-            "p95_ms": 320,
+            "p50_ms": 163,
+            "p95_ms": 174,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -2184,12 +2184,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 693,
-          "p95_ms": 2890,
+          "p95_ms": 902,
           "probes": {
             "p50_ms": 693,
-            "p95_ms": 2890,
+            "p95_ms": 902,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -2216,7 +2216,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 155,
           "p95_ms": 174,
           "probes": {
@@ -2248,12 +2248,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 193,
-          "p95_ms": 217,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 195,
+          "p95_ms": 219,
           "probes": {
-            "p50_ms": 193,
-            "p95_ms": 217,
+            "p50_ms": 195,
+            "p95_ms": 219,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -2280,7 +2280,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 429,
           "p95_ms": 455,
           "probes": {
@@ -2312,12 +2312,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 512,
-          "p95_ms": 524,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 515,
+          "p95_ms": 526,
           "probes": {
-            "p50_ms": 512,
-            "p95_ms": 524,
+            "p50_ms": 515,
+            "p95_ms": 526,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -2344,11 +2344,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 507,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 505,
           "p95_ms": 533,
           "probes": {
-            "p50_ms": 507,
+            "p50_ms": 505,
             "p95_ms": 533,
             "samples": "1-9",
             "success_rate": 1
@@ -2376,7 +2376,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 242,
           "p95_ms": 380,
           "probes": {
@@ -2408,12 +2408,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 147,
-          "p95_ms": 312,
+          "p95_ms": 316,
           "probes": {
             "p50_ms": 147,
-            "p95_ms": 312,
+            "p95_ms": 316,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -2440,11 +2440,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 794,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 633,
           "p95_ms": 3642,
           "probes": {
-            "p50_ms": 794,
+            "p50_ms": 633,
             "p95_ms": 3642,
             "samples": "1-9",
             "success_rate": 1
@@ -2468,12 +2468,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 1000,
-          "p95_ms": 3234,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 633,
+          "p95_ms": 3117,
           "probes": {
-            "p50_ms": 1000,
-            "p95_ms": 3234,
+            "p50_ms": 633,
+            "p95_ms": 3117,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -2500,11 +2500,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 93,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 111,
           "p95_ms": 154,
           "probes": {
-            "p50_ms": 93,
+            "p50_ms": 111,
             "p95_ms": 154,
             "samples": "1-9",
             "success_rate": 1
@@ -2532,7 +2532,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 1678,
           "p95_ms": 7455,
           "probes": {
@@ -2564,11 +2564,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 89,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 99,
           "p95_ms": 167,
           "probes": {
-            "p50_ms": 89,
+            "p50_ms": 99,
             "p95_ms": 167,
             "samples": "1-9",
             "success_rate": 1
@@ -2596,12 +2596,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 73,
-          "p95_ms": 220,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 132,
+          "p95_ms": 221,
           "probes": {
-            "p50_ms": 73,
-            "p95_ms": 220,
+            "p50_ms": 132,
+            "p95_ms": 221,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -2628,11 +2628,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 71,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 68,
           "p95_ms": 75,
           "probes": {
-            "p50_ms": 71,
+            "p50_ms": 68,
             "p95_ms": 75,
             "samples": "1-9",
             "success_rate": 1
@@ -2660,7 +2660,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 910,
           "p95_ms": 7647,
           "probes": {
@@ -2692,12 +2692,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 867,
-          "p95_ms": 963,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 765,
+          "p95_ms": 928,
           "probes": {
-            "p50_ms": 867,
-            "p95_ms": 963,
+            "p50_ms": 765,
+            "p95_ms": 928,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -2724,7 +2724,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 118,
           "p95_ms": 137,
           "probes": {
@@ -2788,7 +2788,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 296,
           "p95_ms": 548,
           "probes": {
@@ -2820,11 +2820,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 831,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 816,
           "p95_ms": 3584,
           "probes": {
-            "p50_ms": 831,
+            "p50_ms": 816,
             "p95_ms": 3584,
             "samples": "1-9",
             "success_rate": 0.875
@@ -2852,7 +2852,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 381,
           "p95_ms": 4798,
           "probes": {
@@ -2884,7 +2884,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 330,
           "p95_ms": 3026,
           "probes": {
@@ -2916,7 +2916,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 294,
           "p95_ms": 13382,
           "probes": {
@@ -2948,11 +2948,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 740,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 798,
           "p95_ms": 1676,
           "probes": {
-            "p50_ms": 740,
+            "p50_ms": 798,
             "p95_ms": 1676,
             "samples": "1-9",
             "success_rate": 1
@@ -2980,7 +2980,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 312,
           "p95_ms": 13882,
           "probes": {
@@ -3012,12 +3012,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-08",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 84,
-          "p95_ms": 97,
+          "p95_ms": 95,
           "probes": {
             "p50_ms": 84,
-            "p95_ms": 97,
+            "p95_ms": 95,
             "samples": "1-9",
             "success_rate": 0.875
           },
@@ -3044,11 +3044,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 571,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 2570,
           "p95_ms": 8804,
           "probes": {
-            "p50_ms": 571,
+            "p50_ms": 2570,
             "p95_ms": 8804,
             "samples": "1-9",
             "success_rate": 1
@@ -3076,7 +3076,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 584,
           "p95_ms": 19223,
           "probes": {
@@ -3108,7 +3108,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 4224,
           "p95_ms": 21713,
           "probes": {
@@ -3140,11 +3140,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 308,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 193,
           "p95_ms": 333,
           "probes": {
-            "p50_ms": 308,
+            "p50_ms": 193,
             "p95_ms": 333,
             "samples": "1-9",
             "success_rate": 1
@@ -3172,12 +3172,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 4914,
-          "p95_ms": 18422,
+          "p95_ms": 10653,
           "probes": {
             "p50_ms": 4914,
-            "p95_ms": 18422,
+            "p95_ms": 10653,
             "samples": "1-9",
             "success_rate": 0.857
           },
@@ -3204,12 +3204,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-07",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 966,
-          "p95_ms": 9704,
+          "p95_ms": 9240,
           "probes": {
             "p50_ms": 966,
-            "p95_ms": 9704,
+            "p95_ms": 9240,
             "samples": "1-9",
             "success_rate": 0.714
           },
@@ -3236,12 +3236,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 134,
-          "p95_ms": 399,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 143,
+          "p95_ms": 410,
           "probes": {
-            "p50_ms": 134,
-            "p95_ms": 399,
+            "p50_ms": 143,
+            "p95_ms": 410,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -3268,7 +3268,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 169,
           "p95_ms": 188,
           "probes": {
@@ -3300,11 +3300,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 69,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 67,
           "p95_ms": 83,
           "probes": {
-            "p50_ms": 69,
+            "p50_ms": 67,
             "p95_ms": 83,
             "samples": "1-9",
             "success_rate": 1
@@ -3332,11 +3332,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 298,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 305,
           "p95_ms": 1938,
           "probes": {
-            "p50_ms": 298,
+            "p50_ms": 305,
             "p95_ms": 1938,
             "samples": "1-9",
             "success_rate": 1
@@ -3396,11 +3396,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 181,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 187,
           "p95_ms": 243,
           "probes": {
-            "p50_ms": 181,
+            "p50_ms": 187,
             "p95_ms": 243,
             "samples": "1-9",
             "success_rate": 1
@@ -3460,12 +3460,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 67,
-          "p95_ms": 76,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 69,
+          "p95_ms": 83,
           "probes": {
-            "p50_ms": 67,
-            "p95_ms": 76,
+            "p50_ms": 69,
+            "p95_ms": 83,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -3492,12 +3492,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 184,
-          "p95_ms": 203,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 191,
+          "p95_ms": 204,
           "probes": {
-            "p50_ms": 184,
-            "p95_ms": 203,
+            "p50_ms": 191,
+            "p95_ms": 204,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -3524,11 +3524,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 175,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 189,
           "p95_ms": 468,
           "probes": {
-            "p50_ms": 175,
+            "p50_ms": 189,
             "p95_ms": 468,
             "samples": "1-9",
             "success_rate": 1
@@ -3556,12 +3556,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 1151,
-          "p95_ms": 1169,
+          "p95_ms": 1196,
           "probes": {
             "p50_ms": 1151,
-            "p95_ms": 1169,
+            "p95_ms": 1196,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -3588,11 +3588,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 2055,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 2060,
           "p95_ms": 2071,
           "probes": {
-            "p50_ms": 2055,
+            "p50_ms": 2060,
             "p95_ms": 2071,
             "samples": "1-9",
             "success_rate": 1
@@ -3620,12 +3620,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 5057,
-          "p95_ms": 5122,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 5061,
+          "p95_ms": 5124,
           "probes": {
-            "p50_ms": 5057,
-            "p95_ms": 5122,
+            "p50_ms": 5061,
+            "p95_ms": 5124,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -3652,12 +3652,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 333,
-          "p95_ms": 658,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 412,
+          "p95_ms": 924,
           "probes": {
-            "p50_ms": 333,
-            "p95_ms": 658,
+            "p50_ms": 412,
+            "p95_ms": 924,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -3748,12 +3748,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 194,
-          "p95_ms": 226,
+          "p95_ms": 225,
           "probes": {
             "p50_ms": 194,
-            "p95_ms": 226,
+            "p95_ms": 225,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -3780,12 +3780,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 958,
-          "p95_ms": 1056,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 1041,
+          "p95_ms": 1118,
           "probes": {
-            "p50_ms": 958,
-            "p95_ms": 1056,
+            "p50_ms": 1041,
+            "p95_ms": 1118,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -3812,7 +3812,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 90,
           "p95_ms": 120,
           "probes": {
@@ -3844,12 +3844,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 60,
-          "p95_ms": 109,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 78,
+          "p95_ms": 118,
           "probes": {
-            "p50_ms": 60,
-            "p95_ms": 109,
+            "p50_ms": 78,
+            "p95_ms": 118,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -3876,11 +3876,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 146,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 143,
           "p95_ms": 165,
           "probes": {
-            "p50_ms": 146,
+            "p50_ms": 143,
             "p95_ms": 165,
             "samples": "1-9",
             "success_rate": 1
@@ -3908,7 +3908,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 149,
           "p95_ms": 165,
           "probes": {
@@ -3940,11 +3940,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 173,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 174,
           "p95_ms": 189,
           "probes": {
-            "p50_ms": 173,
+            "p50_ms": 174,
             "p95_ms": 189,
             "samples": "1-9",
             "success_rate": 1
@@ -3972,11 +3972,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 174,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 167,
           "p95_ms": 230,
           "probes": {
-            "p50_ms": 174,
+            "p50_ms": 167,
             "p95_ms": 230,
             "samples": "1-9",
             "success_rate": 1
@@ -4004,11 +4004,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 190,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 194,
           "p95_ms": 250,
           "probes": {
-            "p50_ms": 190,
+            "p50_ms": 194,
             "p95_ms": 250,
             "samples": "1-9",
             "success_rate": 1
@@ -4036,12 +4036,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 205,
-          "p95_ms": 218,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 197,
+          "p95_ms": 213,
           "probes": {
-            "p50_ms": 205,
-            "p95_ms": 218,
+            "p50_ms": 197,
+            "p95_ms": 213,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -4068,12 +4068,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 227,
-          "p95_ms": 819,
+          "p95_ms": 733,
           "probes": {
             "p50_ms": 227,
-            "p95_ms": 819,
+            "p95_ms": 733,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -4100,12 +4100,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 867,
-          "p95_ms": 1008,
+          "p95_ms": 1096,
           "probes": {
             "p50_ms": 867,
-            "p95_ms": 1008,
+            "p95_ms": 1096,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -4164,7 +4164,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 960,
           "p95_ms": 1066,
           "probes": {
@@ -4196,11 +4196,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 153,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 155,
           "p95_ms": 8370,
           "probes": {
-            "p50_ms": 153,
+            "p50_ms": 155,
             "p95_ms": 8370,
             "samples": "1-9",
             "success_rate": 0.875
@@ -4228,7 +4228,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 8306,
           "p95_ms": 14539,
           "probes": {
@@ -4260,11 +4260,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 143,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 8378,
           "p95_ms": 16779,
           "probes": {
-            "p50_ms": 143,
+            "p50_ms": 8378,
             "p95_ms": 16779,
             "samples": "1-9",
             "success_rate": 0.75
@@ -4292,7 +4292,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 119,
           "p95_ms": 132,
           "probes": {
@@ -4324,12 +4324,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 70,
-          "p95_ms": 90,
+          "p95_ms": 75,
           "probes": {
             "p50_ms": 70,
-            "p95_ms": 90,
+            "p95_ms": 75,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -4356,7 +4356,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 350,
           "p95_ms": 1021,
           "probes": {
@@ -4388,12 +4388,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 1345,
-          "p95_ms": 1445,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 1343,
+          "p95_ms": 1440,
           "probes": {
-            "p50_ms": 1345,
-            "p95_ms": 1445,
+            "p50_ms": 1343,
+            "p95_ms": 1440,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -4420,12 +4420,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 229,
-          "p95_ms": 446,
+          "p95_ms": 359,
           "probes": {
             "p50_ms": 229,
-            "p95_ms": 446,
+            "p95_ms": 359,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -4452,12 +4452,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 150,
-          "p95_ms": 369,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 160,
+          "p95_ms": 371,
           "probes": {
-            "p50_ms": 150,
-            "p95_ms": 369,
+            "p50_ms": 160,
+            "p95_ms": 371,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -4484,12 +4484,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 1153,
-          "p95_ms": 1299,
+          "p95_ms": 1319,
           "probes": {
             "p50_ms": 1153,
-            "p95_ms": 1299,
+            "p95_ms": 1319,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -4516,12 +4516,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 149,
-          "p95_ms": 372,
+          "p95_ms": 354,
           "probes": {
             "p50_ms": 149,
-            "p95_ms": 372,
+            "p95_ms": 354,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -4548,11 +4548,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 1173,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 1184,
           "p95_ms": 1579,
           "probes": {
-            "p50_ms": 1173,
+            "p50_ms": 1184,
             "p95_ms": 1579,
             "samples": "1-9",
             "success_rate": 1
@@ -4580,12 +4580,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 474,
-          "p95_ms": 726,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 276,
+          "p95_ms": 715,
           "probes": {
-            "p50_ms": 474,
-            "p95_ms": 726,
+            "p50_ms": 276,
+            "p95_ms": 715,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -4612,11 +4612,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 744,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 554,
           "p95_ms": 911,
           "probes": {
-            "p50_ms": 744,
+            "p50_ms": 554,
             "p95_ms": 911,
             "samples": "1-9",
             "success_rate": 1
@@ -4644,12 +4644,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 668,
-          "p95_ms": 787,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 660,
+          "p95_ms": 705,
           "probes": {
-            "p50_ms": 668,
-            "p95_ms": 787,
+            "p50_ms": 660,
+            "p95_ms": 705,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -4676,12 +4676,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 152,
-          "p95_ms": 2950,
+          "p95_ms": 417,
           "probes": {
             "p50_ms": 152,
-            "p95_ms": 2950,
+            "p95_ms": 417,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -4708,7 +4708,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 485,
           "p95_ms": 507,
           "probes": {
@@ -4740,12 +4740,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 157,
-          "p95_ms": 408,
+          "p95_ms": 176,
           "probes": {
             "p50_ms": 157,
-            "p95_ms": 408,
+            "p95_ms": 176,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -4772,12 +4772,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 227,
-          "p95_ms": 2596,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 226,
+          "p95_ms": 2529,
           "probes": {
-            "p50_ms": 227,
-            "p95_ms": 2596,
+            "p50_ms": 226,
+            "p95_ms": 2529,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -4804,12 +4804,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 419,
-          "p95_ms": 2728,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 363,
+          "p95_ms": 2722,
           "probes": {
-            "p50_ms": 419,
-            "p95_ms": 2728,
+            "p50_ms": 363,
+            "p95_ms": 2722,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -4836,11 +4836,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 103,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 104,
           "p95_ms": 109,
           "probes": {
-            "p50_ms": 103,
+            "p50_ms": 104,
             "p95_ms": 109,
             "samples": "1-9",
             "success_rate": 1
@@ -4868,7 +4868,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 151,
           "p95_ms": 233,
           "probes": {
@@ -4900,12 +4900,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 112,
-          "p95_ms": 115,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 113,
+          "p95_ms": 119,
           "probes": {
-            "p50_ms": 112,
-            "p95_ms": 115,
+            "p50_ms": 113,
+            "p95_ms": 119,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -4932,12 +4932,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 270,
-          "p95_ms": 277,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 271,
+          "p95_ms": 322,
           "probes": {
-            "p50_ms": 270,
-            "p95_ms": 277,
+            "p50_ms": 271,
+            "p95_ms": 322,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -4964,11 +4964,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 781,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 793,
           "p95_ms": 938,
           "probes": {
-            "p50_ms": 781,
+            "p50_ms": 793,
             "p95_ms": 938,
             "samples": "1-9",
             "success_rate": 1
@@ -4996,12 +4996,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 137,
-          "p95_ms": 156,
+          "p95_ms": 155,
           "probes": {
             "p50_ms": 137,
-            "p95_ms": 156,
+            "p95_ms": 155,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -5060,7 +5060,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 137,
           "p95_ms": 158,
           "probes": {
@@ -5092,12 +5092,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 3200,
-          "p95_ms": 3399,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 3193,
+          "p95_ms": 3298,
           "probes": {
-            "p50_ms": 3200,
-            "p95_ms": 3399,
+            "p50_ms": 3193,
+            "p95_ms": 3298,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -5124,7 +5124,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 243,
           "p95_ms": 260,
           "probes": {
@@ -5156,11 +5156,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 307,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 308,
           "p95_ms": 326,
           "probes": {
-            "p50_ms": 307,
+            "p50_ms": 308,
             "p95_ms": 326,
             "samples": "1-9",
             "success_rate": 1
@@ -5188,11 +5188,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 97,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 100,
           "p95_ms": 146,
           "probes": {
-            "p50_ms": 97,
+            "p50_ms": 100,
             "p95_ms": 146,
             "samples": "1-9",
             "success_rate": 1
@@ -5220,11 +5220,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 185,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 179,
           "p95_ms": 255,
           "probes": {
-            "p50_ms": 185,
+            "p50_ms": 179,
             "p95_ms": 255,
             "samples": "1-9",
             "success_rate": 1
@@ -5252,12 +5252,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 60,
-          "p95_ms": 73,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 61,
+          "p95_ms": 75,
           "probes": {
-            "p50_ms": 60,
-            "p95_ms": 73,
+            "p50_ms": 61,
+            "p95_ms": 75,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -5284,12 +5284,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 85,
-          "p95_ms": 152,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 109,
+          "p95_ms": 222,
           "probes": {
-            "p50_ms": 85,
-            "p95_ms": 152,
+            "p50_ms": 109,
+            "p95_ms": 222,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -5316,7 +5316,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 60,
           "p95_ms": 137,
           "probes": {
@@ -5348,12 +5348,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 2220,
-          "p95_ms": 2589,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 2224,
+          "p95_ms": 2613,
           "probes": {
-            "p50_ms": 2220,
-            "p95_ms": 2589,
+            "p50_ms": 2224,
+            "p95_ms": 2613,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -5380,7 +5380,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 1380,
           "p95_ms": 1536,
           "probes": {
@@ -5412,7 +5412,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 1057,
           "p95_ms": 1199,
           "probes": {
@@ -5444,12 +5444,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 6202,
-          "p95_ms": 6209,
+          "p95_ms": 6223,
           "probes": {
             "p50_ms": 6202,
-            "p95_ms": 6209,
+            "p95_ms": 6223,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -5476,11 +5476,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 1284,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 1286,
           "p95_ms": 1408,
           "probes": {
-            "p50_ms": 1284,
+            "p50_ms": 1286,
             "p95_ms": 1408,
             "samples": "1-9",
             "success_rate": 1
@@ -5508,12 +5508,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 1200,
-          "p95_ms": 1367,
+          "p95_ms": 1394,
           "probes": {
             "p50_ms": 1200,
-            "p95_ms": 1367,
+            "p95_ms": 1394,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -5540,12 +5540,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 378,
-          "p95_ms": 614,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 392,
+          "p95_ms": 1213,
           "probes": {
-            "p50_ms": 378,
-            "p95_ms": 614,
+            "p50_ms": 392,
+            "p95_ms": 1213,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -5572,11 +5572,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 84,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 83,
           "p95_ms": 132,
           "probes": {
-            "p50_ms": 84,
+            "p50_ms": 83,
             "p95_ms": 132,
             "samples": "1-9",
             "success_rate": 1
@@ -5604,12 +5604,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 79,
-          "p95_ms": 115,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 77,
+          "p95_ms": 112,
           "probes": {
-            "p50_ms": 79,
-            "p95_ms": 115,
+            "p50_ms": 77,
+            "p95_ms": 112,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -5636,12 +5636,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 217,
-          "p95_ms": 336,
+          "p95_ms": 308,
           "probes": {
             "p50_ms": 217,
-            "p95_ms": 336,
+            "p95_ms": 308,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -5668,12 +5668,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 392,
-          "p95_ms": 8887,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 398,
+          "p95_ms": 8917,
           "probes": {
-            "p50_ms": 392,
-            "p95_ms": 8887,
+            "p50_ms": 398,
+            "p95_ms": 8917,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -5700,12 +5700,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 125,
-          "p95_ms": 135,
+          "p95_ms": 131,
           "probes": {
             "p50_ms": 125,
-            "p95_ms": 135,
+            "p95_ms": 131,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -5732,12 +5732,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 125,
-          "p95_ms": 137,
+          "p95_ms": 136,
           "probes": {
             "p50_ms": 125,
-            "p95_ms": 137,
+            "p95_ms": 136,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -5764,7 +5764,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 580,
           "p95_ms": 636,
           "probes": {
@@ -5796,12 +5796,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 188,
-          "p95_ms": 237,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 207,
+          "p95_ms": 296,
           "probes": {
-            "p50_ms": 188,
-            "p95_ms": 237,
+            "p50_ms": 207,
+            "p95_ms": 296,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -5828,12 +5828,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 334,
-          "p95_ms": 655,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 544,
+          "p95_ms": 665,
           "probes": {
-            "p50_ms": 334,
-            "p95_ms": 655,
+            "p50_ms": 544,
+            "p95_ms": 665,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -5860,11 +5860,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 552,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 607,
           "p95_ms": 687,
           "probes": {
-            "p50_ms": 552,
+            "p50_ms": 607,
             "p95_ms": 687,
             "samples": "1-9",
             "success_rate": 1
@@ -5892,11 +5892,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 636,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 613,
           "p95_ms": 765,
           "probes": {
-            "p50_ms": 636,
+            "p50_ms": 613,
             "p95_ms": 765,
             "samples": "1-9",
             "success_rate": 1
@@ -5924,11 +5924,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 180,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 171,
           "p95_ms": 326,
           "probes": {
-            "p50_ms": 180,
+            "p50_ms": 171,
             "p95_ms": 326,
             "samples": "1-9",
             "success_rate": 1
@@ -5956,12 +5956,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 132,
-          "p95_ms": 253,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 143,
+          "p95_ms": 255,
           "probes": {
-            "p50_ms": 132,
-            "p95_ms": 253,
+            "p50_ms": 143,
+            "p95_ms": 255,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -5988,12 +5988,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 342,
-          "p95_ms": 1301,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 389,
+          "p95_ms": 1356,
           "probes": {
-            "p50_ms": 342,
-            "p95_ms": 1301,
+            "p50_ms": 389,
+            "p95_ms": 1356,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -6020,11 +6020,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 595,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 792,
           "p95_ms": 1193,
           "probes": {
-            "p50_ms": 595,
+            "p50_ms": 792,
             "p95_ms": 1193,
             "samples": "1-9",
             "success_rate": 1
@@ -6052,11 +6052,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 79,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 77,
           "p95_ms": 114,
           "probes": {
-            "p50_ms": 79,
+            "p50_ms": 77,
             "p95_ms": 114,
             "samples": "1-9",
             "success_rate": 1
@@ -6084,12 +6084,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 101,
-          "p95_ms": 141,
+          "p95_ms": 127,
           "probes": {
             "p50_ms": 101,
-            "p95_ms": 141,
+            "p95_ms": 127,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -6116,12 +6116,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 124,
-          "p95_ms": 137,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 127,
+          "p95_ms": 160,
           "probes": {
-            "p50_ms": 124,
-            "p95_ms": 137,
+            "p50_ms": 127,
+            "p95_ms": 160,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -6148,11 +6148,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 78,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 76,
           "p95_ms": 87,
           "probes": {
-            "p50_ms": 78,
+            "p50_ms": 76,
             "p95_ms": 87,
             "samples": "1-9",
             "success_rate": 1
@@ -6180,12 +6180,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 75,
-          "p95_ms": 99,
+          "p95_ms": 104,
           "probes": {
             "p50_ms": 75,
-            "p95_ms": 99,
+            "p95_ms": 104,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -6212,7 +6212,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 336,
           "p95_ms": 832,
           "probes": {
@@ -6244,11 +6244,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 529,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 541,
           "p95_ms": 593,
           "probes": {
-            "p50_ms": 529,
+            "p50_ms": 541,
             "p95_ms": 593,
             "samples": "1-9",
             "success_rate": 1
@@ -6276,12 +6276,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 4524,
-          "p95_ms": 4558,
+          "p95_ms": 4559,
           "probes": {
             "p50_ms": 4524,
-            "p95_ms": 4558,
+            "p95_ms": 4559,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -6308,12 +6308,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 83,
-          "p95_ms": 92,
+          "p95_ms": 93,
           "probes": {
             "p50_ms": 83,
-            "p95_ms": 92,
+            "p95_ms": 93,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -6340,11 +6340,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 120,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 116,
           "p95_ms": 172,
           "probes": {
-            "p50_ms": 120,
+            "p50_ms": 116,
             "p95_ms": 172,
             "samples": "1-9",
             "success_rate": 1
@@ -6372,11 +6372,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 1747,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 1545,
           "p95_ms": 3585,
           "probes": {
-            "p50_ms": 1747,
+            "p50_ms": 1545,
             "p95_ms": 3585,
             "samples": "1-9",
             "success_rate": 1
@@ -6404,11 +6404,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 52,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 55,
           "p95_ms": 113,
           "probes": {
-            "p50_ms": 52,
+            "p50_ms": 55,
             "p95_ms": 113,
             "samples": "1-9",
             "success_rate": 1
@@ -6436,7 +6436,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 486,
           "p95_ms": 518,
           "probes": {
@@ -6468,7 +6468,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 2174,
           "p95_ms": 2225,
           "probes": {
@@ -6500,12 +6500,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 89,
-          "p95_ms": 113,
+          "p95_ms": 154,
           "probes": {
             "p50_ms": 89,
-            "p95_ms": 113,
+            "p95_ms": 154,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -6532,12 +6532,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 141,
-          "p95_ms": 155,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 143,
+          "p95_ms": 156,
           "probes": {
-            "p50_ms": 141,
-            "p95_ms": 155,
+            "p50_ms": 143,
+            "p95_ms": 156,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -6564,11 +6564,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 105,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 147,
           "p95_ms": 208,
           "probes": {
-            "p50_ms": 105,
+            "p50_ms": 147,
             "p95_ms": 208,
             "samples": "1-9",
             "success_rate": 1
@@ -6596,11 +6596,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 80,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 79,
           "p95_ms": 90,
           "probes": {
-            "p50_ms": 80,
+            "p50_ms": 79,
             "p95_ms": 90,
             "samples": "1-9",
             "success_rate": 1
@@ -6628,11 +6628,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 400,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 386,
           "p95_ms": 660,
           "probes": {
-            "p50_ms": 400,
+            "p50_ms": 386,
             "p95_ms": 660,
             "samples": "1-9",
             "success_rate": 1
@@ -6660,12 +6660,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 56,
-          "p95_ms": 67,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 54,
+          "p95_ms": 58,
           "probes": {
-            "p50_ms": 56,
-            "p95_ms": 67,
+            "p50_ms": 54,
+            "p95_ms": 58,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -6692,7 +6692,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 1344,
           "p95_ms": 2027,
           "probes": {
@@ -6724,11 +6724,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 301,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 297,
           "p95_ms": 312,
           "probes": {
-            "p50_ms": 301,
+            "p50_ms": 297,
             "p95_ms": 312,
             "samples": "1-9",
             "success_rate": 1
@@ -6752,12 +6752,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 286,
-          "p95_ms": 329,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 284,
+          "p95_ms": 317,
           "probes": {
-            "p50_ms": 286,
-            "p95_ms": 329,
+            "p50_ms": 284,
+            "p95_ms": 317,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -6784,12 +6784,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 191,
-          "p95_ms": 201,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 189,
+          "p95_ms": 196,
           "probes": {
-            "p50_ms": 191,
-            "p95_ms": 201,
+            "p50_ms": 189,
+            "p95_ms": 196,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -6816,11 +6816,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 204,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 211,
           "p95_ms": 252,
           "probes": {
-            "p50_ms": 204,
+            "p50_ms": 211,
             "p95_ms": 252,
             "samples": "1-9",
             "success_rate": 1
@@ -6848,12 +6848,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 670,
-          "p95_ms": 750,
+          "p95_ms": 843,
           "probes": {
             "p50_ms": 670,
-            "p95_ms": 750,
+            "p95_ms": 843,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -6912,7 +6912,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 196,
           "p95_ms": 209,
           "probes": {
@@ -6976,12 +6976,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 1200,
-          "p95_ms": 1224,
+          "p95_ms": 1232,
           "probes": {
             "p50_ms": 1200,
-            "p95_ms": 1224,
+            "p95_ms": 1232,
             "samples": "1-9",
             "success_rate": 0.875
           },
@@ -7072,12 +7072,12 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
+          "last_ok_day": "2026-12-10",
           "p50_ms": 207,
-          "p95_ms": 4577,
+          "p95_ms": 268,
           "probes": {
             "p50_ms": 207,
-            "p95_ms": 4577,
+            "p95_ms": 268,
             "samples": "1-9",
             "success_rate": 1
           },
@@ -7104,11 +7104,11 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": "2026-12-09",
-          "p50_ms": 536,
+          "last_ok_day": "2026-12-10",
+          "p50_ms": 620,
           "p95_ms": 1252,
           "probes": {
-            "p50_ms": 536,
+            "p50_ms": 620,
             "p95_ms": 1252,
             "samples": "1-9",
             "success_rate": 1
@@ -7125,7 +7125,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-09T16:39:03.672Z",
+  "generated_at": "2026-12-10T06:53:00.758Z",
   "method": "success_rate = share of calls the provider answered with HTTP 200, over the daily probes plus, once a provider has 20 or more real calls in the window, real calls too (cache misses only; 5xx and upstream failures count against it, 4xx is the caller's and is left out). p50_ms and p95_ms are over successful calls. samples is a bucket of the call count.",
   "schema": "https://data.openkrill.app/catalog/schema/health.schema.json",
   "window_days": 7
