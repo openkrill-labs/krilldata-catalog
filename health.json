@@ -64,6 +64,38 @@
         }
       ]
     },
+    "abusech/botnet-c2-blocklist": {
+      "providers": [
+        {
+          "binding": "own:abusech/botnet-c2-blocklist",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "adoptium/feature-releases": {
       "providers": [
         {
@@ -2588,6 +2620,38 @@
         }
       ]
     },
+    "aws/ip-ranges": {
+      "providers": [
+        {
+          "binding": "own:aws/ip-ranges",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "bankofcanada/valet-search": {
       "providers": [
         {
@@ -2844,6 +2908,38 @@
         }
       ]
     },
+    "blockchair/chain-stats": {
+      "providers": [
+        {
+          "binding": "own:blockchair/chain-stats",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "bmkg/felt-earthquakes": {
       "providers": [
         {
@@ -2908,6 +3004,230 @@
         }
       ]
     },
+    "bnm/kijang-emas": {
+      "providers": [
+        {
+          "binding": "own:bnm/kijang-emas",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "bnm/myr-exchange-rate": {
+      "providers": [
+        {
+          "binding": "own:bnm/myr-exchange-rate",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "bnm/opr": {
+      "providers": [
+        {
+          "binding": "own:bnm/opr",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "boc/bond-yields": {
+      "providers": [
+        {
+          "binding": "own:boc/bond-yields",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "boc/cpi-measures": {
+      "providers": [
+        {
+          "binding": "own:boc/cpi-measures",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "boc/fx-rates": {
+      "providers": [
+        {
+          "binding": "own:boc/fx-rates",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "boc/policy-rate": {
+      "providers": [
+        {
+          "binding": "own:boc/policy-rate",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "brasilapi/banks": {
       "providers": [
         {
@@ -2940,10 +3260,106 @@
         }
       ]
     },
+    "brasilapi/cep": {
+      "providers": [
+        {
+          "binding": "own:brasilapi/cep",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "brasilapi/ddd": {
       "providers": [
         {
           "binding": "own:brasilapi/ddd",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "brasilapi/national-holidays": {
+      "providers": [
+        {
+          "binding": "own:brasilapi/national-holidays",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "brasilapi/pix-participants": {
+      "providers": [
+        {
+          "binding": "own:brasilapi/pix-participants",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -3132,6 +3548,38 @@
         }
       ]
     },
+    "bundesbank/fx-rate": {
+      "providers": [
+        {
+          "binding": "own:bundesbank/fx-rate",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "catalogueoflife/name-search": {
       "providers": [
         {
@@ -3260,6 +3708,38 @@
         }
       ]
     },
+    "cdc/life-expectancy": {
+      "providers": [
+        {
+          "binding": "own:cdc/life-expectancy",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "cdc/nndss-weekly": {
       "providers": [
         {
@@ -3356,6 +3836,70 @@
         }
       ]
     },
+    "cdc/provisional-deaths": {
+      "providers": [
+        {
+          "binding": "own:cdc/provisional-deaths",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cdc/wastewater-viral": {
+      "providers": [
+        {
+          "binding": "own:cdc/wastewater-viral",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "celestrak/orbit-group": {
       "providers": [
         {
@@ -3411,6 +3955,38 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "celestrak/satellite-catalog": {
+      "providers": [
+        {
+          "binding": "own:celestrak/satellite-catalog",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -8284,6 +8860,38 @@
         }
       ]
     },
+    "censusgeo/tract-by-point": {
+      "providers": [
+        {
+          "binding": "own:censusgeo/tract-by-point",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "cftc/cot-disaggregated": {
       "providers": [
         {
@@ -8380,6 +8988,38 @@
         }
       ]
     },
+    "chainlist/evm-chains": {
+      "providers": [
+        {
+          "binding": "own:chainlist/evm-chains",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "cheapshark/game-deals": {
       "providers": [
         {
@@ -8416,6 +9056,38 @@
       "providers": [
         {
           "binding": "own:cheapshark/game-price-lookup",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cheapshark/stores": {
+      "providers": [
+        {
+          "binding": "own:cheapshark/stores",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -8764,6 +9436,70 @@
         }
       ]
     },
+    "citybikes/network-stations": {
+      "providers": [
+        {
+          "binding": "own:citybikes/network-stations",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "citybikes/networks": {
+      "providers": [
+        {
+          "binding": "own:citybikes/networks",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "cleveland_museum/artwork": {
       "providers": [
         {
@@ -8892,6 +9628,70 @@
         }
       ]
     },
+    "clinicaltables/hpo-search": {
+      "providers": [
+        {
+          "binding": "own:clinicaltables/hpo-search",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "clinicaltables/icd10cm-search": {
+      "providers": [
+        {
+          "binding": "own:clinicaltables/icd10cm-search",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "clinicaltables/ncbi-genes": {
       "providers": [
         {
@@ -8928,6 +9728,38 @@
       "providers": [
         {
           "binding": "own:clinicaltables/rxterms",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "clinicaltables/snps-search": {
+      "providers": [
+        {
+          "binding": "own:clinicaltables/snps-search",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -9084,6 +9916,38 @@
         }
       ]
     },
+    "cloudflare/ip-ranges": {
+      "providers": [
+        {
+          "binding": "own:cloudflare/ip-ranges",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "cms/dialysis-facilities": {
       "providers": [
         {
@@ -9120,6 +9984,70 @@
       "providers": [
         {
           "binding": "own:cms/drug-spending",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cms/home-health-agencies": {
+      "providers": [
+        {
+          "binding": "own:cms/home-health-agencies",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cms/hospital-infections": {
+      "providers": [
+        {
+          "binding": "own:cms/hospital-infections",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -9216,6 +10144,102 @@
       "providers": [
         {
           "binding": "own:cms/provider-data-hospitals",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cnb/czeonia": {
+      "providers": [
+        {
+          "binding": "own:cnb/czeonia",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cnb/fx-daily": {
+      "providers": [
+        {
+          "binding": "own:cnb/fx-daily",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cocoapods/pod-info": {
+      "providers": [
+        {
+          "binding": "own:cocoapods/pod-info",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -10520,6 +11544,38 @@
         }
       ]
     },
+    "defillama/hacks": {
+      "providers": [
+        {
+          "binding": "own:defillama/hacks",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "defillama/open-interest": {
       "providers": [
         {
@@ -10648,6 +11704,38 @@
         }
       ]
     },
+    "defillama/stablecoin-chains": {
+      "providers": [
+        {
+          "binding": "own:defillama/stablecoin-chains",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "defillama/stablecoin-supply": {
       "providers": [
         {
@@ -10744,6 +11832,38 @@
         }
       ]
     },
+    "defillama/yields-pool-chart": {
+      "providers": [
+        {
+          "binding": "own:defillama/yields-pool-chart",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "depsdev/dependencies": {
       "providers": [
         {
@@ -10831,6 +11951,230 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "deribit/btc-index": {
+      "providers": [
+        {
+          "binding": "own:deribit/btc-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "deribit/funding-chart": {
+      "providers": [
+        {
+          "binding": "own:deribit/funding-chart",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "deribit/instruments": {
+      "providers": [
+        {
+          "binding": "own:deribit/instruments",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "deribit/volatility-index": {
+      "providers": [
+        {
+          "binding": "own:deribit/volatility-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "dexscreener/pair-search": {
+      "providers": [
+        {
+          "binding": "own:dexscreener/pair-search",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "dexscreener/token-boosts": {
+      "providers": [
+        {
+          "binding": "own:dexscreener/token-boosts",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "dexscreener/token-pairs": {
+      "providers": [
+        {
+          "binding": "own:dexscreener/token-pairs",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -11375,6 +12719,294 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "eccc/city-weather": {
+      "providers": [
+        {
+          "binding": "own:eccc/city-weather",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "eccc/climate-daily": {
+      "providers": [
+        {
+          "binding": "own:eccc/climate-daily",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "eccc/climate-monthly": {
+      "providers": [
+        {
+          "binding": "own:eccc/climate-monthly",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "eccc/climate-station": {
+      "providers": [
+        {
+          "binding": "own:eccc/climate-station",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "eccc/hydrometric-daily": {
+      "providers": [
+        {
+          "binding": "own:eccc/hydrometric-daily",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "eccc/hydrometric-realtime": {
+      "providers": [
+        {
+          "binding": "own:eccc/hydrometric-realtime",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "eccc/hydrometric-station": {
+      "providers": [
+        {
+          "binding": "own:eccc/hydrometric-station",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "eccc/record-temperatures": {
+      "providers": [
+        {
+          "binding": "own:eccc/record-temperatures",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "eccc/surface-observations": {
+      "providers": [
+        {
+          "binding": "own:eccc/surface-observations",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -16024,6 +17656,134 @@
         }
       ]
     },
+    "elia/belgium-imbalance-price": {
+      "providers": [
+        {
+          "binding": "own:elia/belgium-imbalance-price",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "elia/belgium-load": {
+      "providers": [
+        {
+          "binding": "own:elia/belgium-load",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "elia/solar-power": {
+      "providers": [
+        {
+          "binding": "own:elia/solar-power",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "elia/wind-power": {
+      "providers": [
+        {
+          "binding": "own:elia/wind-power",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "endoflife/product": {
       "providers": [
         {
@@ -16079,6 +17839,166 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "energidata/co2-emission-dk": {
+      "providers": [
+        {
+          "binding": "own:energidata/co2-emission-dk",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "energidata/day-ahead-prices": {
+      "providers": [
+        {
+          "binding": "own:energidata/day-ahead-prices",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "energidata/forecasts": {
+      "providers": [
+        {
+          "binding": "own:energidata/forecasts",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "energidata/production-dk": {
+      "providers": [
+        {
+          "binding": "own:energidata/production-dk",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "energidata/system-now": {
+      "providers": [
+        {
+          "binding": "own:energidata/system-now",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -16472,6 +18392,38 @@
         }
       ]
     },
+    "epa/uv-index-zip": {
+      "providers": [
+        {
+          "binding": "own:epa/uv-index-zip",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "epss/daily-scores": {
       "providers": [
         {
@@ -16559,6 +18511,38 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "erapi/latest-rates-open": {
+      "providers": [
+        {
+          "binding": "own:erapi/latest-rates-open",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -16751,6 +18735,38 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fastly/public-ip-list": {
+      "providers": [
+        {
+          "binding": "own:fastly/public-ip-list",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -16988,6 +19004,134 @@
       "providers": [
         {
           "binding": "own:fedora/release-list",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fema/disaster-declarations": {
+      "providers": [
+        {
+          "binding": "own:fema/disaster-declarations",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fema/disaster-summaries": {
+      "providers": [
+        {
+          "binding": "own:fema/disaster-summaries",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fema/housing-owners": {
+      "providers": [
+        {
+          "binding": "own:fema/housing-owners",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fema/public-assistance": {
+      "providers": [
+        {
+          "binding": "own:fema/public-assistance",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -17592,6 +19736,38 @@
         }
       ]
     },
+    "freddie/mortgage-rates": {
+      "providers": [
+        {
+          "binding": "own:freddie/mortgage-rates",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "freetogame/free-games": {
       "providers": [
         {
@@ -17660,6 +19836,38 @@
       "providers": [
         {
           "binding": "own:fsa/food-alerts",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "gamerpower/giveaways": {
+      "providers": [
+        {
+          "binding": "own:gamerpower/giveaways",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -17903,6 +20111,134 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "geckoterminal/dex-networks": {
+      "providers": [
+        {
+          "binding": "own:geckoterminal/dex-networks",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "geckoterminal/new-pools": {
+      "providers": [
+        {
+          "binding": "own:geckoterminal/new-pools",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "geckoterminal/pool-ohlcv": {
+      "providers": [
+        {
+          "binding": "own:geckoterminal/pool-ohlcv",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "geckoterminal/trending-pools": {
+      "providers": [
+        {
+          "binding": "own:geckoterminal/trending-pools",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -18255,6 +20591,70 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "gios/air-quality-index": {
+      "providers": [
+        {
+          "binding": "own:gios/air-quality-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "gios/air-stations": {
+      "providers": [
+        {
+          "binding": "own:gios/air-stations",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -18648,6 +21048,70 @@
         }
       ]
     },
+    "goldapi/spot-price": {
+      "providers": [
+        {
+          "binding": "own:goldapi/spot-price",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "google_maven/androidx-versions": {
+      "providers": [
+        {
+          "binding": "own:google_maven/androidx-versions",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "google_play/app-info": {
       "providers": [
         {
@@ -18671,6 +21135,38 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "googlecloud/ip-ranges": {
+      "providers": [
+        {
+          "binding": "own:googlecloud/ip-ranges",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -18840,6 +21336,38 @@
         }
       ]
     },
+    "healthcanada/recent-recalls": {
+      "providers": [
+        {
+          "binding": "own:healthcanada/recent-recalls",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "hexpm/package": {
       "providers": [
         {
@@ -18927,6 +21455,198 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "hkma/credit-card-stats": {
+      "providers": [
+        {
+          "binding": "own:hkma/credit-card-stats",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "hkma/hibor-daily": {
+      "providers": [
+        {
+          "binding": "own:hkma/hibor-daily",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "hkma/interbank-rates": {
+      "providers": [
+        {
+          "binding": "own:hkma/interbank-rates",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "hko/climate-max-temp": {
+      "providers": [
+        {
+          "binding": "own:hko/climate-max-temp",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "hko/climate-mean-temp": {
+      "providers": [
+        {
+          "binding": "own:hko/climate-mean-temp",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "hko/climate-min-temp": {
+      "providers": [
+        {
+          "binding": "own:hko/climate-min-temp",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -19032,6 +21752,38 @@
         }
       ]
     },
+    "hko/local-forecast": {
+      "providers": [
+        {
+          "binding": "own:hko/local-forecast",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "hko/rainfall-nowcast": {
       "providers": [
         {
@@ -19068,6 +21820,38 @@
       "providers": [
         {
           "binding": "own:hko/sunrise-sunset-moon",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "hko/tide-times": {
+      "providers": [
+        {
+          "binding": "own:hko/tide-times",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -19736,6 +22520,70 @@
         }
       ]
     },
+    "ibge/ipca-aggregates": {
+      "providers": [
+        {
+          "binding": "own:ibge/ipca-aggregates",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ibge/municipalities": {
+      "providers": [
+        {
+          "binding": "own:ibge/municipalities",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "imf/indicator": {
       "providers": [
         {
@@ -19791,6 +22639,70 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "imgw/hydro-latest": {
+      "providers": [
+        {
+          "binding": "own:imgw/hydro-latest",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "imgw/synop-latest": {
+      "providers": [
+        {
+          "binding": "own:imgw/synop-latest",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -20216,6 +23128,102 @@
         }
       ]
     },
+    "irishrail/current-trains": {
+      "providers": [
+        {
+          "binding": "own:irishrail/current-trains",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "irishrail/station-board": {
+      "providers": [
+        {
+          "binding": "own:irishrail/station-board",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "irishrail/stations": {
+      "providers": [
+        {
+          "binding": "own:irishrail/stations",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "iso4217/currency-codes": {
       "providers": [
         {
@@ -20312,6 +23320,38 @@
         }
       ]
     },
+    "iss/iss-tle": {
+      "providers": [
+        {
+          "binding": "own:iss/iss-tle",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "itis/species-search": {
       "providers": [
         {
@@ -20380,6 +23420,38 @@
       "providers": [
         {
           "binding": "own:jetbrains/ide-releases",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "jetbrains/plugin-info": {
+      "providers": [
+        {
+          "binding": "own:jetbrains/plugin-info",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -20943,6 +24015,102 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "jupiter/solana-swap-quote": {
+      "providers": [
+        {
+          "binding": "own:jupiter/solana-swap-quote",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "jupiter/solana-token-price": {
+      "providers": [
+        {
+          "binding": "own:jupiter/solana-token-price",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "jupiter/solana-token-search": {
+      "providers": [
+        {
+          "binding": "own:jupiter/solana-token-search",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -21528,6 +24696,102 @@
         }
       ]
     },
+    "lichess/opening-masters": {
+      "providers": [
+        {
+          "binding": "own:lichess/opening-masters",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "lichess/tablebase": {
+      "providers": [
+        {
+          "binding": "own:lichess/tablebase",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "lido/steth-apr": {
+      "providers": [
+        {
+          "binding": "own:lido/steth-apr",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "linkedin/ads/detail": {
       "providers": [
         {
@@ -21976,6 +25240,38 @@
         }
       ]
     },
+    "melpa/emacs-packages": {
+      "providers": [
+        {
+          "binding": "own:melpa/emacs-packages",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "mempool/blocks": {
       "providers": [
         {
@@ -22008,6 +25304,102 @@
         }
       ]
     },
+    "mempool/difficulty-adjustment": {
+      "providers": [
+        {
+          "binding": "own:mempool/difficulty-adjustment",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "mempool/lightning-stats": {
+      "providers": [
+        {
+          "binding": "own:mempool/lightning-stats",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "mempool/mining-hashrate": {
+      "providers": [
+        {
+          "binding": "own:mempool/mining-hashrate",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "mempool/pools": {
       "providers": [
         {
@@ -22031,6 +25423,102 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "mempool/price-bitcoin": {
+      "providers": [
+        {
+          "binding": "own:mempool/price-bitcoin",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "mempool/reward-stats": {
+      "providers": [
+        {
+          "binding": "own:mempool/reward-stats",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "metacpan/module-info": {
+      "providers": [
+        {
+          "binding": "own:metacpan/module-info",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -22159,6 +25647,166 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "mfapi/fund-nav": {
+      "providers": [
+        {
+          "binding": "own:mfapi/fund-nav",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "mfapi/fund-search": {
+      "providers": [
+        {
+          "binding": "own:mfapi/fund-search",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "mozilla/firefox-history": {
+      "providers": [
+        {
+          "binding": "own:mozilla/firefox-history",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "mozilla/firefox-versions": {
+      "providers": [
+        {
+          "binding": "own:mozilla/firefox-versions",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "mozilla/thunderbird-versions": {
+      "providers": [
+        {
+          "binding": "own:mozilla/thunderbird-versions",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -22511,6 +26159,102 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "nbp/fx-bid-ask": {
+      "providers": [
+        {
+          "binding": "own:nbp/fx-bid-ask",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "nbp/fx-rate-table": {
+      "providers": [
+        {
+          "binding": "own:nbp/fx-rate-table",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "nbp/gold-price": {
+      "providers": [
+        {
+          "binding": "own:nbp/gold-price",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -23224,10 +26968,106 @@
         }
       ]
     },
+    "noaa_tides/air-pressure": {
+      "providers": [
+        {
+          "binding": "own:noaa_tides/air-pressure",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "noaa_tides/air-temperature": {
+      "providers": [
+        {
+          "binding": "own:noaa_tides/air-temperature",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "noaa_tides/currents-predictions": {
       "providers": [
         {
           "binding": "own:noaa_tides/currents-predictions",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "noaa_tides/datums": {
+      "providers": [
+        {
+          "binding": "own:noaa_tides/datums",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -23375,6 +27215,38 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "noaa_tides/wind": {
+      "providers": [
+        {
+          "binding": "own:noaa_tides/wind",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -24056,6 +27928,38 @@
         }
       ]
     },
+    "nyfed/primary-dealer-series": {
+      "providers": [
+        {
+          "binding": "own:nyfed/primary-dealer-series",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "nyfed/repo-operations": {
       "providers": [
         {
@@ -24088,10 +27992,74 @@
         }
       ]
     },
+    "nyfed/securities-lending": {
+      "providers": [
+        {
+          "binding": "own:nyfed/securities-lending",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "nyfed/sofr": {
       "providers": [
         {
           "binding": "own:nyfed/sofr",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "nyfed/sofr-averages": {
+      "providers": [
+        {
+          "binding": "own:nyfed/sofr-averages",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -24188,6 +28156,70 @@
       "providers": [
         {
           "binding": "own:nyfed/treasury-operations",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "obis/occurrence-count": {
+      "providers": [
+        {
+          "binding": "own:obis/occurrence-count",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "obis/taxon-search": {
+      "providers": [
+        {
+          "binding": "own:obis/taxon-search",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -24504,6 +28536,38 @@
         }
       ]
     },
+    "openchain/signature-lookup": {
+      "providers": [
+        {
+          "binding": "own:openchain/signature-lookup",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "opendota/hero-stats": {
       "providers": [
         {
@@ -24568,6 +28632,38 @@
         }
       ]
     },
+    "openfda/device-classification": {
+      "providers": [
+        {
+          "binding": "own:openfda/device-classification",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "openfda/device-recalls": {
       "providers": [
         {
@@ -24591,6 +28687,38 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "openfda/drug-approvals": {
+      "providers": [
+        {
+          "binding": "own:openfda/drug-approvals",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -24655,6 +28783,70 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "openfda/drug-shortages": {
+      "providers": [
+        {
+          "binding": "own:openfda/drug-shortages",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "openfda/food-recalls": {
+      "providers": [
+        {
+          "binding": "own:openfda/food-recalls",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -24856,6 +29048,70 @@
         }
       ]
     },
+    "openligadb/bundesliga-matchday": {
+      "providers": [
+        {
+          "binding": "own:openligadb/bundesliga-matchday",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "openligadb/bundesliga-table": {
+      "providers": [
+        {
+          "binding": "own:openligadb/bundesliga-table",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "openrouter/llm-models": {
       "providers": [
         {
@@ -24911,6 +29167,38 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "oracle_cloud/oci-ip-ranges": {
+      "providers": [
+        {
+          "binding": "own:oracle_cloud/oci-ip-ranges",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -25103,6 +29391,70 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "paris/road-works": {
+      "providers": [
+        {
+          "binding": "own:paris/road-works",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "paris/velib-availability": {
+      "providers": [
+        {
+          "binding": "own:paris/velib-availability",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -27096,6 +31448,166 @@
         }
       ]
     },
+    "redhat/cve-detail": {
+      "providers": [
+        {
+          "binding": "own:redhat/cve-detail",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "redhat/cve-list": {
+      "providers": [
+        {
+          "binding": "own:redhat/cve-list",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ree/spain-demand": {
+      "providers": [
+        {
+          "binding": "own:ree/spain-demand",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ree/spain-generation-mix": {
+      "providers": [
+        {
+          "binding": "own:ree/spain-generation-mix",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ree/spain-pvpc-prices": {
+      "providers": [
+        {
+          "binding": "own:ree/spain-pvpc-prices",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "repology/package-versions": {
       "providers": [
         {
@@ -27215,6 +31727,70 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "riot_ddragon/lol-champions": {
+      "providers": [
+        {
+          "binding": "own:riot_ddragon/lol-champions",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "riot_ddragon/lol-versions": {
+      "providers": [
+        {
+          "binding": "own:riot_ddragon/lol-versions",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -27800,6 +32376,134 @@
         }
       ]
     },
+    "sec/company-concept": {
+      "providers": [
+        {
+          "binding": "own:sec/company-concept",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "sec/company-tickers": {
+      "providers": [
+        {
+          "binding": "own:sec/company-tickers",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "sec/submissions-recent": {
+      "providers": [
+        {
+          "binding": "own:sec/submissions-recent",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "sec/xbrl-frames": {
+      "providers": [
+        {
+          "binding": "own:sec/xbrl-frames",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "shikimori/search": {
       "providers": [
         {
@@ -28152,6 +32856,38 @@
         }
       ]
     },
+    "smhi/hydrology-flow": {
+      "providers": [
+        {
+          "binding": "own:smhi/hydrology-flow",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "snapchat/profile": {
       "providers": [
         {
@@ -28252,6 +32988,38 @@
       "providers": [
         {
           "binding": "own:sncf/train-regularity",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "softwareheritage/archive-counters": {
+      "providers": [
+        {
+          "binding": "own:softwareheritage/archive-counters",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -28472,6 +33240,198 @@
         }
       ]
     },
+    "statuspage/incident-history": {
+      "providers": [
+        {
+          "binding": "own:statuspage/incident-history",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statuspage/scheduled-maintenance": {
+      "providers": [
+        {
+          "binding": "own:statuspage/scheduled-maintenance",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statuspage/service-status": {
+      "providers": [
+        {
+          "binding": "own:statuspage/service-status",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "steamspy/app-details": {
+      "providers": [
+        {
+          "binding": "own:steamspy/app-details",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "steamspy/genre": {
+      "providers": [
+        {
+          "binding": "own:steamspy/genre",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "steamspy/top-100-two-weeks": {
+      "providers": [
+        {
+          "binding": "own:steamspy/top-100-two-weeks",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "string/interactions": {
       "providers": [
         {
@@ -28664,6 +33624,102 @@
         }
       ]
     },
+    "swpc/electron-flux": {
+      "providers": [
+        {
+          "binding": "own:swpc/electron-flux",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "swpc/f107-flux": {
+      "providers": [
+        {
+          "binding": "own:swpc/f107-flux",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "swpc/interplanetary-field": {
+      "providers": [
+        {
+          "binding": "own:swpc/interplanetary-field",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "swpc/kp-index": {
       "providers": [
         {
@@ -28700,6 +33756,134 @@
       "providers": [
         {
           "binding": "own:swpc/planetary-k-forecast",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "swpc/proton-flux": {
+      "providers": [
+        {
+          "binding": "own:swpc/proton-flux",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "swpc/solar-probabilities": {
+      "providers": [
+        {
+          "binding": "own:swpc/solar-probabilities",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "swpc/solar-regions": {
+      "providers": [
+        {
+          "binding": "own:swpc/solar-regions",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "swpc/solar-wind": {
+      "providers": [
+        {
+          "binding": "own:swpc/solar-wind",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -28796,6 +33980,38 @@
       "providers": [
         {
           "binding": "own:swpc/sunspot-cycle",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "swpc/xray-flares": {
+      "providers": [
+        {
+          "binding": "own:swpc/xray-flares",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -28984,6 +34200,70 @@
         }
       ]
     },
+    "tfl/cycle-hire-occupancy": {
+      "providers": [
+        {
+          "binding": "own:tfl/cycle-hire-occupancy",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "tfl/journey-planner": {
+      "providers": [
+        {
+          "binding": "own:tfl/journey-planner",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "tfl/line-disruptions": {
       "providers": [
         {
@@ -29048,6 +34328,38 @@
         }
       ]
     },
+    "tfl/road-disruptions": {
+      "providers": [
+        {
+          "binding": "own:tfl/road-disruptions",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "tfl/road-status": {
       "providers": [
         {
@@ -29071,6 +34383,70 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "tfl/stoppoint-search": {
+      "providers": [
+        {
+          "binding": "own:tfl/stoppoint-search",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "tfl/tube-arrivals": {
+      "providers": [
+        {
+          "binding": "own:tfl/tube-arrivals",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -30264,6 +35640,70 @@
         }
       ]
     },
+    "ubuntu/cve-status": {
+      "providers": [
+        {
+          "binding": "own:ubuntu/cve-status",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ubuntu/security-notices": {
+      "providers": [
+        {
+          "binding": "own:ubuntu/security-notices",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "ukea/bathing-water": {
       "providers": [
         {
@@ -31192,6 +36632,102 @@
         }
       ]
     },
+    "usgs_elev/elevation": {
+      "providers": [
+        {
+          "binding": "own:usgs_elev/elevation",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "usgs_geomag/geomagnetic-field": {
+      "providers": [
+        {
+          "binding": "own:usgs_geomag/geomagnetic-field",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "usgs_geomag/observatories": {
+      "providers": [
+        {
+          "binding": "own:usgs_geomag/observatories",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "usgsvolc/volcano-list": {
       "providers": [
         {
@@ -31791,6 +37327,38 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "wienerlinien/vienna-disruptions": {
+      "providers": [
+        {
+          "binding": "own:wienerlinien/vienna-disruptions",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -32564,6 +38132,134 @@
         }
       ]
     },
+    "wordpress/core-versions": {
+      "providers": [
+        {
+          "binding": "own:wordpress/core-versions",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "wordpress/plugin-info": {
+      "providers": [
+        {
+          "binding": "own:wordpress/plugin-info",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "wordpress/plugin-search": {
+      "providers": [
+        {
+          "binding": "own:wordpress/plugin-search",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "wordpress/theme-info": {
+      "providers": [
+        {
+          "binding": "own:wordpress/theme-info",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "worldbank/country": {
       "providers": [
         {
@@ -32728,6 +38424,70 @@
       "providers": [
         {
           "binding": "own:x_community/post",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ygoprodeck/card-info": {
+      "providers": [
+        {
+          "binding": "own:ygoprodeck/card-info",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ygoprodeck/card-sets": {
+      "providers": [
+        {
+          "binding": "own:ygoprodeck/card-sets",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -33493,7 +39253,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-16T18:56:04.268Z",
+  "generated_at": "2026-12-17T00:56:18.434Z",
   "method": "success_rate = share of calls the provider answered with HTTP 200, over the daily probes plus, once a provider has 20 or more real calls in the window, real calls too (cache misses only; 5xx and upstream failures count against it, 4xx is the caller's and is left out). p50_ms and p95_ms are over successful calls. samples is a bucket of the call count.",
   "schema": "https://data.openkrill.app/catalog/schema/health.schema.json",
   "window_days": 7
