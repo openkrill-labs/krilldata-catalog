@@ -4924,10 +4924,266 @@
         }
       ]
     },
+    "cbs_statline/births-and-deaths-monthly": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/births-and-deaths-monthly",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/building-input-costs": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/building-input-costs",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/building-material-costs": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/building-material-costs",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/building-output-prices-excl-vat": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/building-output-prices-excl-vat",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/building-output-prices-incl-vat": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/building-output-prices-incl-vat",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/building-wage-costs": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/building-wage-costs",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/cheese-production": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/cheese-production",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "cbs_statline/consumer-expectations": {
       "providers": [
         {
           "binding": "own:cbs_statline/consumer-expectations",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/cpi-twelve-month-average": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/cpi-twelve-month-average",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -4968,7 +5224,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": null,
+          "last_ok_day": "2026-12-17",
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -5032,7 +5288,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": null,
+          "last_ok_day": "2026-12-17",
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -5148,10 +5404,106 @@
         }
       ]
     },
+    "cbs_statline/environmental-investments": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/environmental-investments",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/existing-dwelling-production-prices": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/existing-dwelling-production-prices",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "cbs_statline/existing-home-prices": {
       "providers": [
         {
           "binding": "own:cbs_statline/existing-home-prices",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/filled-vacancies": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/filled-vacancies",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -5276,10 +5628,234 @@
         }
       ]
     },
+    "cbs_statline/government-balance-share-of-gdp": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/government-balance-share-of-gdp",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/government-debt-share-of-gdp": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/government-debt-share-of-gdp",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/government-expenditure-share-of-gdp": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/government-expenditure-share-of-gdp",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/government-revenue-share-of-gdp": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/government-revenue-share-of-gdp",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/hicp-euro-area": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/hicp-euro-area",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/hicp-netherlands": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/hicp-netherlands",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-17",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "cbs_statline/home-sales": {
       "providers": [
         {
           "binding": "own:cbs_statline/home-sales",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/inflation-rate-since-1963": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/inflation-rate-since-1963",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -5372,10 +5948,138 @@
         }
       ]
     },
+    "cbs_statline/milk-supply": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/milk-supply",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-17",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "cbs_statline/natural-gas-supply": {
       "providers": [
         {
           "binding": "own:cbs_statline/natural-gas-supply",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/new-dwelling-production-prices": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/new-dwelling-production-prices",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/new-vacancies": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/new-vacancies",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/population-total": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/population-total",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -5436,6 +6140,102 @@
         }
       ]
     },
+    "cbs_statline/tourism-inbound-expenditure": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/tourism-inbound-expenditure",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/tourism-jobs": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/tourism-jobs",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "cbs_statline/tourism-value-added": {
+      "providers": [
+        {
+          "binding": "own:cbs_statline/tourism-value-added",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "cbs_statline/unemployment-rate-monthly": {
       "providers": [
         {
@@ -5448,7 +6248,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": null,
+          "last_ok_day": "2026-12-17",
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -21316,7 +22116,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": null,
+          "last_ok_day": "2026-12-17",
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -23512,6 +24312,38 @@
         }
       ]
     },
+    "eurostat/food-inflation-oils-fats": {
+      "providers": [
+        {
+          "binding": "own:eurostat/food-inflation-oils-fats",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "eurostat/forest-area-share": {
       "providers": [
         {
@@ -23800,6 +24632,38 @@
         }
       ]
     },
+    "eurostat/government-consumption-gdp": {
+      "providers": [
+        {
+          "binding": "own:eurostat/government-consumption-gdp",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "eurostat/government-debt": {
       "providers": [
         {
@@ -23928,10 +24792,138 @@
         }
       ]
     },
+    "eurostat/government-interest-paid-gdp": {
+      "providers": [
+        {
+          "binding": "own:eurostat/government-interest-paid-gdp",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "eurostat/government-investment-gdp": {
+      "providers": [
+        {
+          "binding": "own:eurostat/government-investment-gdp",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "eurostat/government-net-lending-gdp": {
+      "providers": [
+        {
+          "binding": "own:eurostat/government-net-lending-gdp",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "eurostat/government-revenue-gdp": {
       "providers": [
         {
           "binding": "own:eurostat/government-revenue-gdp",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "eurostat/government-social-benefits-gdp": {
+      "providers": [
+        {
+          "binding": "own:eurostat/government-social-benefits-gdp",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -26116,7 +27108,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": null,
+          "last_ok_day": "2026-12-17",
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -27407,6 +28399,38 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "eurostat/urban-living-conditions": {
+      "providers": [
+        {
+          "binding": "own:eurostat/urban-living-conditions",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-17",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -43416,6 +44440,774 @@
         }
       ]
     },
+    "ons/uk-average-weekly-earnings": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-average-weekly-earnings",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-cpi-annual-rate-by-group": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-cpi-annual-rate-by-group",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-17",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-cpi-index-by-group": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-cpi-index-by-group",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-cpih-annual-rate": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-cpih-annual-rate",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-current-account": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-current-account",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-economic-inactivity-rate": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-economic-inactivity-rate",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-employment-rate": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-employment-rate",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-gdp-growth": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-gdp-growth",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-gdp-level": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-gdp-level",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-gross-fixed-capital-formation": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-gross-fixed-capital-formation",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-monthly-gva-index": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-monthly-gva-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-people-in-employment": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-people-in-employment",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-population": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-population",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-production-index": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-production-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-public-net-borrowing": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-public-net-borrowing",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-public-net-debt": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-public-net-debt",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-real-earnings-index": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-real-earnings-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-retail-sales": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-retail-sales",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-rpi-annual-rate": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-rpi-annual-rate",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-rpi-index": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-rpi-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-trade-in-goods-and-services": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-trade-in-goods-and-services",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-trade-in-services-balance": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-trade-in-services-balance",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-unemployed-people": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-unemployed-people",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ons/uk-unemployment-rate": {
+      "providers": [
+        {
+          "binding": "own:ons/uk-unemployment-rate",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "open_vsx/package": {
       "providers": [
         {
@@ -48696,6 +50488,1382 @@
         }
       ]
     },
+    "scb/ai-use-by-enterprises": {
+      "providers": [
+        {
+          "binding": "own:scb/ai-use-by-enterprises",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/air-pollutant-emissions-by-sector": {
+      "providers": [
+        {
+          "binding": "own:scb/air-pollutant-emissions-by-sector",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/balance-of-payments-by-item": {
+      "providers": [
+        {
+          "binding": "own:scb/balance-of-payments-by-item",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/births-and-infant-mortality": {
+      "providers": [
+        {
+          "binding": "own:scb/births-and-infant-mortality",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/building-permits-floor-area": {
+      "providers": [
+        {
+          "binding": "own:scb/building-permits-floor-area",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/business-cycle-clock": {
+      "providers": [
+        {
+          "binding": "own:scb/business-cycle-clock",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/cloud-computing-use-by-enterprises": {
+      "providers": [
+        {
+          "binding": "own:scb/cloud-computing-use-by-enterprises",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/construction-cost-index-by-cost-type": {
+      "providers": [
+        {
+          "binding": "own:scb/construction-cost-index-by-cost-type",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/cpi-by-division": {
+      "providers": [
+        {
+          "binding": "own:scb/cpi-by-division",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/cpif-excluding-energy": {
+      "providers": [
+        {
+          "binding": "own:scb/cpif-excluding-energy",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/cpif-inflation": {
+      "providers": [
+        {
+          "binding": "own:scb/cpif-inflation",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-17",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/crude-birth-rate-by-region": {
+      "providers": [
+        {
+          "binding": "own:scb/crude-birth-rate-by-region",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/election-turnout-by-municipality": {
+      "providers": [
+        {
+          "binding": "own:scb/election-turnout-by-municipality",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/electricity-and-fuel-cpi": {
+      "providers": [
+        {
+          "binding": "own:scb/electricity-and-fuel-cpi",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/electricity-consumption-by-usage-area": {
+      "providers": [
+        {
+          "binding": "own:scb/electricity-consumption-by-usage-area",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/electricity-grid-prices": {
+      "providers": [
+        {
+          "binding": "own:scb/electricity-grid-prices",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/electricity-supplier-switches": {
+      "providers": [
+        {
+          "binding": "own:scb/electricity-supplier-switches",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/electricity-supply-by-source": {
+      "providers": [
+        {
+          "binding": "own:scb/electricity-supply-by-source",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/electricity-trade-by-country": {
+      "providers": [
+        {
+          "binding": "own:scb/electricity-trade-by-country",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/food-prices-by-item": {
+      "providers": [
+        {
+          "binding": "own:scb/food-prices-by-item",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/fuel-purchase-prices-energy-sector": {
+      "providers": [
+        {
+          "binding": "own:scb/fuel-purchase-prices-energy-sector",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/goods-trade-balance": {
+      "providers": [
+        {
+          "binding": "own:scb/goods-trade-balance",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/greenhouse-gas-emissions-by-sector": {
+      "providers": [
+        {
+          "binding": "own:scb/greenhouse-gas-emissions-by-sector",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/hicp-sweden": {
+      "providers": [
+        {
+          "binding": "own:scb/hicp-sweden",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-17",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/house-price-index-by-region": {
+      "providers": [
+        {
+          "binding": "own:scb/house-price-index-by-region",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/house-sales-and-prices": {
+      "providers": [
+        {
+          "binding": "own:scb/house-sales-and-prices",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/household-consumption-by-purpose": {
+      "providers": [
+        {
+          "binding": "own:scb/household-consumption-by-purpose",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/household-disposable-income-items": {
+      "providers": [
+        {
+          "binding": "own:scb/household-disposable-income-items",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/household-gas-prices": {
+      "providers": [
+        {
+          "binding": "own:scb/household-gas-prices",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/household-saving-and-debt-ratios": {
+      "providers": [
+        {
+          "binding": "own:scb/household-saving-and-debt-ratios",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/industrial-production-by-industry": {
+      "providers": [
+        {
+          "binding": "own:scb/industrial-production-by-industry",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/industry-turnover-index": {
+      "providers": [
+        {
+          "binding": "own:scb/industry-turnover-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/job-openings-by-industry": {
+      "providers": [
+        {
+          "binding": "own:scb/job-openings-by-industry",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/job-openings-by-region": {
+      "providers": [
+        {
+          "binding": "own:scb/job-openings-by-region",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/labour-cost-index-private-sector": {
+      "providers": [
+        {
+          "binding": "own:scb/labour-cost-index-private-sector",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/local-tax-rates": {
+      "providers": [
+        {
+          "binding": "own:scb/local-tax-rates",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-17",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/municipal-salaries": {
+      "providers": [
+        {
+          "binding": "own:scb/municipal-salaries",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/private-sector-profitability-by-industry": {
+      "providers": [
+        {
+          "binding": "own:scb/private-sector-profitability-by-industry",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/rd-appropriations": {
+      "providers": [
+        {
+          "binding": "own:scb/rd-appropriations",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/regional-authority-salaries": {
+      "providers": [
+        {
+          "binding": "own:scb/regional-authority-salaries",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/retail-sales-index-by-store-type": {
+      "providers": [
+        {
+          "binding": "own:scb/retail-sales-index-by-store-type",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/seasonal-home-price-index": {
+      "providers": [
+        {
+          "binding": "own:scb/seasonal-home-price-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/services-trade-key-figures": {
+      "providers": [
+        {
+          "binding": "own:scb/services-trade-key-figures",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "scb/sweden-population": {
       "providers": [
         {
@@ -48719,6 +51887,166 @@
           },
           "samples": "1-9",
           "success_rate": 0.5,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/swedish-business-electricity-prices": {
+      "providers": [
+        {
+          "binding": "own:scb/swedish-business-electricity-prices",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/swedish-household-electricity-prices": {
+      "providers": [
+        {
+          "binding": "own:scb/swedish-household-electricity-prices",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/tax-ratio-by-tax-type": {
+      "providers": [
+        {
+          "binding": "own:scb/tax-ratio-by-tax-type",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/unemployment-duration": {
+      "providers": [
+        {
+          "binding": "own:scb/unemployment-duration",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "scb/vehicle-register-by-type": {
+      "providers": [
+        {
+          "binding": "own:scb/vehicle-register-by-type",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-17",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -49976,6 +53304,38 @@
         }
       ]
     },
+    "ssb/bank-deposits-by-sector": {
+      "providers": [
+        {
+          "binding": "own:ssb/bank-deposits-by-sector",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "ssb/bankruptcies": {
       "providers": [
         {
@@ -50008,10 +53368,170 @@
         }
       ]
     },
+    "ssb/building-permits-monthly": {
+      "providers": [
+        {
+          "binding": "own:ssb/building-permits-monthly",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/children-living-arrangements-by-county": {
+      "providers": [
+        {
+          "binding": "own:ssb/children-living-arrangements-by-county",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/company-accounts-by-industry": {
+      "providers": [
+        {
+          "binding": "own:ssb/company-accounts-by-industry",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/company-key-ratios-by-industry": {
+      "providers": [
+        {
+          "binding": "own:ssb/company-key-ratios-by-industry",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "ssb/construction-cost-index": {
       "providers": [
         {
           "binding": "own:ssb/construction-cost-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/construction-production-index": {
+      "providers": [
+        {
+          "binding": "own:ssb/construction-production-index",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -50136,10 +53656,202 @@
         }
       ]
     },
+    "ssb/couples-by-household-type": {
+      "providers": [
+        {
+          "binding": "own:ssb/couples-by-household-type",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/credit-card-interest-rates": {
+      "providers": [
+        {
+          "binding": "own:ssb/credit-card-interest-rates",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/domestic-loan-debt-by-lender": {
+      "providers": [
+        {
+          "binding": "own:ssb/domestic-loan-debt-by-lender",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "ssb/dwelling-permits-and-completions": {
       "providers": [
         {
           "binding": "own:ssb/dwelling-permits-and-completions",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/dwelling-transfers-by-municipality": {
+      "providers": [
+        {
+          "binding": "own:ssb/dwelling-transfers-by-municipality",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/earnings-by-industry": {
+      "providers": [
+        {
+          "binding": "own:ssb/earnings-by-industry",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-17",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/electricity-balance": {
+      "providers": [
+        {
+          "binding": "own:ssb/electricity-balance",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -50200,6 +53912,38 @@
         }
       ]
     },
+    "ssb/electricity-industry-key-figures": {
+      "providers": [
+        {
+          "binding": "own:ssb/electricity-industry-key-figures",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "ssb/electricity-price-by-contract": {
       "providers": [
         {
@@ -50232,10 +53976,74 @@
         }
       ]
     },
+    "ssb/electricity-prices-by-consumer-group": {
+      "providers": [
+        {
+          "binding": "own:ssb/electricity-prices-by-consumer-group",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "ssb/employed-persons-by-industry": {
       "providers": [
         {
           "binding": "own:ssb/employed-persons-by-industry",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/engine-fuel-prices": {
+      "providers": [
+        {
+          "binding": "own:ssb/engine-fuel-prices",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -50328,10 +54136,138 @@
         }
       ]
     },
+    "ssb/foreign-assets-and-liabilities-of-companies": {
+      "providers": [
+        {
+          "binding": "own:ssb/foreign-assets-and-liabilities-of-companies",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/foreign-assets-by-country": {
+      "providers": [
+        {
+          "binding": "own:ssb/foreign-assets-by-country",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/foundations-accounts": {
+      "providers": [
+        {
+          "binding": "own:ssb/foundations-accounts",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "ssb/gdp-and-expenditure": {
       "providers": [
         {
           "binding": "own:ssb/gdp-and-expenditure",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/gender-equality-indicators": {
+      "providers": [
+        {
+          "binding": "own:ssb/gender-equality-indicators",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -50424,6 +54360,38 @@
         }
       ]
     },
+    "ssb/household-debt-and-asset-ratios": {
+      "providers": [
+        {
+          "binding": "own:ssb/household-debt-and-asset-ratios",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "ssb/household-electricity-prices": {
       "providers": [
         {
@@ -50460,6 +54428,70 @@
       "providers": [
         {
           "binding": "own:ssb/household-income-account",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/households-by-county": {
+      "providers": [
+        {
+          "binding": "own:ssb/households-by-county",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/immigration-by-citizenship": {
+      "providers": [
+        {
+          "binding": "own:ssb/immigration-by-citizenship",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -50584,10 +54616,138 @@
         }
       ]
     },
+    "ssb/industry-investment-by-branch": {
+      "providers": [
+        {
+          "binding": "own:ssb/industry-investment-by-branch",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/job-creation-and-destruction-by-industry": {
+      "providers": [
+        {
+          "binding": "own:ssb/job-creation-and-destruction-by-industry",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "ssb/job-vacancies": {
       "providers": [
         {
           "binding": "own:ssb/job-vacancies",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/labour-cost-index-by-industry": {
+      "providers": [
+        {
+          "binding": "own:ssb/labour-cost-index-by-industry",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-17",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/labour-cost-index-international": {
+      "providers": [
+        {
+          "binding": "own:ssb/labour-cost-index-international",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -50648,10 +54808,138 @@
         }
       ]
     },
+    "ssb/life-insurance-balance-sheet": {
+      "providers": [
+        {
+          "binding": "own:ssb/life-insurance-balance-sheet",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/life-insurance-results": {
+      "providers": [
+        {
+          "binding": "own:ssb/life-insurance-results",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "ssb/live-births-by-sex": {
       "providers": [
         {
           "binding": "own:ssb/live-births-by-sex",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/loneliness-by-education": {
+      "providers": [
+        {
+          "binding": "own:ssb/loneliness-by-education",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/m3-by-money-holding-sector": {
+      "providers": [
+        {
+          "binding": "own:ssb/m3-by-money-holding-sector",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -50693,6 +54981,294 @@
             "success_rate": null
           },
           "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/monetary-aggregates": {
+      "providers": [
+        {
+          "binding": "own:ssb/monetary-aggregates",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/municipal-housing-key-figures": {
+      "providers": [
+        {
+          "binding": "own:ssb/municipal-housing-key-figures",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/new-dwelling-price-index": {
+      "providers": [
+        {
+          "binding": "own:ssb/new-dwelling-price-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/nibor-and-policy-rate": {
+      "providers": [
+        {
+          "binding": "own:ssb/nibor-and-policy-rate",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-17",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/non-life-insurance-balance-sheet": {
+      "providers": [
+        {
+          "binding": "own:ssb/non-life-insurance-balance-sheet",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/non-life-insurance-results": {
+      "providers": [
+        {
+          "binding": "own:ssb/non-life-insurance-results",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/norges-bank-balance-sheet": {
+      "providers": [
+        {
+          "binding": "own:ssb/norges-bank-balance-sheet",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-17",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/oil-activities-principal-figures": {
+      "providers": [
+        {
+          "binding": "own:ssb/oil-activities-principal-figures",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/oil-and-gas-investment-costs": {
+      "providers": [
+        {
+          "binding": "own:ssb/oil-and-gas-investment-costs",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-17",
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -50776,10 +55352,106 @@
         }
       ]
     },
+    "ssb/productive-forest-area": {
+      "providers": [
+        {
+          "binding": "own:ssb/productive-forest-area",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "ssb/quarterly-population-changes": {
       "providers": [
         {
           "binding": "own:ssb/quarterly-population-changes",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/rd-expenditure-by-sector": {
+      "providers": [
+        {
+          "binding": "own:ssb/rd-expenditure-by-sector",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/refugee-numbers-by-status": {
+      "providers": [
+        {
+          "binding": "own:ssb/refugee-numbers-by-status",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -50872,6 +55544,70 @@
         }
       ]
     },
+    "ssb/road-construction-cost-index": {
+      "providers": [
+        {
+          "binding": "own:ssb/road-construction-cost-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/road-maintenance-cost-index": {
+      "providers": [
+        {
+          "binding": "own:ssb/road-maintenance-cost-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "ssb/road-traffic-accidents": {
       "providers": [
         {
@@ -50908,6 +55644,134 @@
       "providers": [
         {
           "binding": "own:ssb/service-producer-prices",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/share-issues-by-sector": {
+      "providers": [
+        {
+          "binding": "own:ssb/share-issues-by-sector",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/spot-metal-prices": {
+      "providers": [
+        {
+          "binding": "own:ssb/spot-metal-prices",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/svalbard-population": {
+      "providers": [
+        {
+          "binding": "own:ssb/svalbard-population",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ssb/temporary-employees-by-industry": {
+      "providers": [
+        {
+          "binding": "own:ssb/temporary-employees-by-industry",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -51064,6 +55928,38 @@
         }
       ]
     },
+    "statcan/average-weekly-earnings": {
+      "providers": [
+        {
+          "binding": "own:statcan/average-weekly-earnings",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "statcan/british-columbia-unemployment-rate": {
       "providers": [
         {
@@ -51077,6 +55973,38 @@
             "success_rate": null
           },
           "last_ok_day": "2026-12-17",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/canada-coal-production": {
+      "providers": [
+        {
+          "binding": "own:statcan/canada-coal-production",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -51192,10 +56120,106 @@
         }
       ]
     },
+    "statcan/canada-core-inflation-cpi-trim": {
+      "providers": [
+        {
+          "binding": "own:statcan/canada-core-inflation-cpi-trim",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "statcan/canada-cpi": {
       "providers": [
         {
           "binding": "own:statcan/canada-cpi",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/canada-crude-oil-production": {
+      "providers": [
+        {
+          "binding": "own:statcan/canada-crude-oil-production",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/canada-electricity-generation": {
+      "providers": [
+        {
+          "binding": "own:statcan/canada-electricity-generation",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -51352,6 +56376,70 @@
         }
       ]
     },
+    "statcan/canada-farm-cash-receipts": {
+      "providers": [
+        {
+          "binding": "own:statcan/canada-farm-cash-receipts",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/canada-fisher-commodity-price-index": {
+      "providers": [
+        {
+          "binding": "own:statcan/canada-fisher-commodity-price-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "statcan/canada-full-time-employment": {
       "providers": [
         {
@@ -51384,10 +56472,74 @@
         }
       ]
     },
+    "statcan/canada-housing-starts": {
+      "providers": [
+        {
+          "binding": "own:statcan/canada-housing-starts",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-17",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "statcan/canada-labour-force": {
       "providers": [
         {
           "binding": "own:statcan/canada-labour-force",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-17",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/canada-lumber-production": {
+      "providers": [
+        {
+          "binding": "own:statcan/canada-lumber-production",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -51608,6 +56760,70 @@
         }
       ]
     },
+    "statcan/canada-mortgage-lending-rate": {
+      "providers": [
+        {
+          "binding": "own:statcan/canada-mortgage-lending-rate",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/canada-natural-gas-production": {
+      "providers": [
+        {
+          "binding": "own:statcan/canada-natural-gas-production",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "statcan/canada-older-worker-unemployment-rate": {
       "providers": [
         {
@@ -51749,6 +56965,38 @@
             "success_rate": null
           },
           "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/canada-trade-by-partner": {
+      "providers": [
+        {
+          "binding": "own:statcan/canada-trade-by-partner",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-17",
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -51960,6 +57208,38 @@
         }
       ]
     },
+    "statcan/commercial-rents-price-index": {
+      "providers": [
+        {
+          "binding": "own:statcan/commercial-rents-price-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "statcan/cube-list": {
       "providers": [
         {
@@ -51992,10 +57272,266 @@
         }
       ]
     },
+    "statcan/ei-regular-beneficiaries": {
+      "providers": [
+        {
+          "binding": "own:statcan/ei-regular-beneficiaries",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/electric-power-price-index": {
+      "providers": [
+        {
+          "binding": "own:statcan/electric-power-price-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/farm-product-price-index": {
+      "providers": [
+        {
+          "binding": "own:statcan/farm-product-price-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/freight-rail-price-index": {
+      "providers": [
+        {
+          "binding": "own:statcan/freight-rail-price-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/gasoline-pump-price": {
+      "providers": [
+        {
+          "binding": "own:statcan/gasoline-pump-price",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/industrial-product-price-index": {
+      "providers": [
+        {
+          "binding": "own:statcan/industrial-product-price-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/job-vacancy-rate": {
+      "providers": [
+        {
+          "binding": "own:statcan/job-vacancy-rate",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "statcan/manitoba-unemployment-rate": {
       "providers": [
         {
           "binding": "own:statcan/manitoba-unemployment-rate",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/manufacturing-capacity-utilization": {
+      "providers": [
+        {
+          "binding": "own:statcan/manufacturing-capacity-utilization",
           "id": "krilldata",
           "includes_traffic": false,
           "last_24h": {
@@ -52164,7 +57700,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": null,
+          "last_ok_day": "2026-12-17",
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -52197,6 +57733,38 @@
             "success_rate": null
           },
           "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/new-housing-price-index-by-city": {
+      "providers": [
+        {
+          "binding": "own:statcan/new-housing-price-index-by-city",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-17",
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -52440,6 +58008,102 @@
         }
       ]
     },
+    "statcan/railway-carloadings": {
+      "providers": [
+        {
+          "binding": "own:statcan/railway-carloadings",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/raw-materials-price-index": {
+      "providers": [
+        {
+          "binding": "own:statcan/raw-materials-price-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/retail-sales-by-store-type": {
+      "providers": [
+        {
+          "binding": "own:statcan/retail-sales-by-store-type",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-17",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "statcan/saskatchewan-unemployment-rate": {
       "providers": [
         {
@@ -52485,6 +58149,102 @@
             "success_rate": null
           },
           "last_ok_day": "2026-12-17",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/trucking-freight-price-index": {
+      "providers": [
+        {
+          "binding": "own:statcan/trucking-freight-price-index",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/wholesale-trade-inventories": {
+      "providers": [
+        {
+          "binding": "own:statcan/wholesale-trade-inventories",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statcan/wholesale-trade-sales": {
+      "providers": [
+        {
+          "binding": "own:statcan/wholesale-trade-sales",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -54948,7 +60708,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": null,
+          "last_ok_day": "2026-12-17",
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -60277,7 +66037,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-17T19:44:18.749Z",
+  "generated_at": "2026-12-17T23:37:43.397Z",
   "method": "success_rate = share of calls the provider answered with HTTP 200, over the daily probes plus, once a provider has 20 or more real calls in the window, real calls too (cache misses only; 5xx and upstream failures count against it, 4xx is the caller's and is left out). p50_ms and p95_ms are over successful calls. samples is a bucket of the call count.",
   "schema": "https://data.openkrill.app/catalog/schema/health.schema.json",
   "window_days": 7
