@@ -20120,6 +20120,166 @@
         }
       ]
     },
+    "ecb/bank-interest-rates-ecb": {
+      "providers": [
+        {
+          "binding": "own:ecb/bank-interest-rates-ecb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ecb/bank-lending-growth-ecb": {
+      "providers": [
+        {
+          "binding": "own:ecb/bank-lending-growth-ecb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ecb/banknotes-in-circulation-ecb": {
+      "providers": [
+        {
+          "binding": "own:ecb/banknotes-in-circulation-ecb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ecb/consumer-expectations-ecb": {
+      "providers": [
+        {
+          "binding": "own:ecb/consumer-expectations-ecb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ecb/country-financial-stress-ecb": {
+      "providers": [
+        {
+          "binding": "own:ecb/country-financial-stress-ecb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "ecb/ecb-series": {
       "providers": [
         {
@@ -20143,6 +20303,38 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ecb/effective-exchange-rates-ecb": {
+      "providers": [
+        {
+          "binding": "own:ecb/effective-exchange-rates-ecb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -20248,6 +20440,38 @@
         }
       ]
     },
+    "ecb/euro-short-term-rate-ecb": {
+      "providers": [
+        {
+          "binding": "own:ecb/euro-short-term-rate-ecb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "ecb/exchange-rate": {
       "providers": [
         {
@@ -20280,6 +20504,38 @@
         }
       ]
     },
+    "ecb/financial-stress-index-ecb": {
+      "providers": [
+        {
+          "binding": "own:ecb/financial-stress-index-ecb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "ecb/hicp-inflation": {
       "providers": [
         {
@@ -20303,6 +20559,70 @@
           },
           "samples": "1-9",
           "success_rate": 1,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ecb/key-interest-rates-ecb": {
+      "providers": [
+        {
+          "binding": "own:ecb/key-interest-rates-ecb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ecb/long-term-government-bond-yields-ecb": {
+      "providers": [
+        {
+          "binding": "own:ecb/long-term-government-bond-yields-ecb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -20376,6 +20696,102 @@
         }
       ]
     },
+    "ecb/money-supply-stocks-ecb": {
+      "providers": [
+        {
+          "binding": "own:ecb/money-supply-stocks-ecb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ecb/professional-forecasters-ecb": {
+      "providers": [
+        {
+          "binding": "own:ecb/professional-forecasters-ecb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ecb/target-balances-ecb": {
+      "providers": [
+        {
+          "binding": "own:ecb/target-balances-ecb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "ecb/unemployment": {
       "providers": [
         {
@@ -20399,6 +20815,38 @@
           },
           "samples": "1-9",
           "success_rate": 0.75,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "ecb/wage-tracker-ecb": {
+      "providers": [
+        {
+          "binding": "own:ecb/wage-tracker-ecb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -33935,6 +34383,1478 @@
           },
           "samples": "1-9",
           "success_rate": 0.75,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/air-emissions-by-sector-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/air-emissions-by-sector-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/applied-sciences-students-by-field-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/applied-sciences-students-by-field-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/apprentices-by-field-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/apprentices-by-field-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/births-and-fertility-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/births-and-fertility-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/business-demography-by-industry-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/business-demography-by-industry-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/business-demography-by-legal-form-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/business-demography-by-legal-form-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/compulsory-school-pupils-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/compulsory-school-pupils-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/construction-spending-by-region-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/construction-spending-by-region-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/corporate-balance-sheet-structure-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/corporate-balance-sheet-structure-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/deaths-and-life-expectancy-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/deaths-and-life-expectancy-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/demographic-balance-by-age-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/demographic-balance-by-age-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/demographic-balance-by-canton-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/demographic-balance-by-canton-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/demographic-balance-by-citizenship-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/demographic-balance-by-citizenship-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/divorces-and-divortiality-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/divorces-and-divortiality-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/education-grants-by-canton-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/education-grants-by-canton-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/emigration-by-canton-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/emigration-by-canton-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/energy-use-by-sector-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/energy-use-by-sector-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/establishments-and-employment-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/establishments-and-employment-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/film-admissions-by-origin-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/film-admissions-by-origin-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/forest-area-by-canton-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/forest-area-by-canton-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/forestry-accounts-by-canton-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/forestry-accounts-by-canton-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/home-care-by-canton-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/home-care-by-canton-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/hospital-capacity-by-canton-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/hospital-capacity-by-canton-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/hospital-staff-by-canton-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/hospital-staff-by-canton-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/hotel-capacity-and-occupancy-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/hotel-capacity-and-occupancy-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/hotel-stays-by-canton-and-origin-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/hotel-stays-by-canton-and-origin-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/hotel-stays-by-month-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/hotel-stays-by-month-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/immigration-by-canton-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/immigration-by-canton-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/income-compensation-allowances-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/income-compensation-allowances-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/marriages-and-nuptiality-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/marriages-and-nuptiality-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/new-dwellings-by-region-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/new-dwellings-by-region-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/occupational-pension-funds-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/occupational-pension-funds-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/old-age-pensions-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/old-age-pensions-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/police-recorded-offences-by-canton-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/police-recorded-offences-by-canton-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/population-by-age-and-sex-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/population-by-age-and-sex-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/road-accidents-by-canton-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/road-accidents-by-canton-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/road-casualties-by-vehicle-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/road-casualties-by-vehicle-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/social-assistance-by-canton-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/social-assistance-by-canton-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/supplementary-benefits-by-canton-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/supplementary-benefits-by-canton-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/teachers-by-canton-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/teachers-by-canton-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/tourism-satellite-account-by-canton-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/tourism-satellite-account-by-canton-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/university-graduates-by-field-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/university-graduates-by-field-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/university-students-by-field-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/university-students-by-field-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/wages-by-industry-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/wages-by-industry-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/wages-by-occupation-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/wages-by-occupation-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "fso/wood-harvest-by-canton-switzerland": {
+      "providers": [
+        {
+          "binding": "own:fso/wood-harvest-by-canton-switzerland",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -75669,7 +77589,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-18T12:41:08.965Z",
+  "generated_at": "2026-12-18T18:06:49.684Z",
   "method": "success_rate = share of calls the provider answered with HTTP 200, over the daily probes plus, once a provider has 20 or more real calls in the window, real calls too (cache misses only; 5xx and upstream failures count against it, 4xx is the caller's and is left out). p50_ms and p95_ms are over successful calls. samples is a bucket of the call count.",
   "schema": "https://data.openkrill.app/catalog/schema/health.schema.json",
   "window_days": 7
