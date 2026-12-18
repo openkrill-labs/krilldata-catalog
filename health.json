@@ -8636,6 +8636,550 @@
         }
       ]
     },
+    "censtatd/business-receipts-index-hong-kong": {
+      "providers": [
+        {
+          "binding": "own:censtatd/business-receipts-index-hong-kong",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "censtatd/consumer-price-index-hong-kong": {
+      "providers": [
+        {
+          "binding": "own:censtatd/consumer-price-index-hong-kong",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-18",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "censtatd/container-throughput-hong-kong": {
+      "providers": [
+        {
+          "binding": "own:censtatd/container-throughput-hong-kong",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-18",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "censtatd/exports-by-commodity-division-hong-kong": {
+      "providers": [
+        {
+          "binding": "own:censtatd/exports-by-commodity-division-hong-kong",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "censtatd/gdp-by-economic-activity-hong-kong": {
+      "providers": [
+        {
+          "binding": "own:censtatd/gdp-by-economic-activity-hong-kong",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "censtatd/gdp-by-expenditure-component-hong-kong": {
+      "providers": [
+        {
+          "binding": "own:censtatd/gdp-by-expenditure-component-hong-kong",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "censtatd/imports-by-commodity-division-hong-kong": {
+      "providers": [
+        {
+          "binding": "own:censtatd/imports-by-commodity-division-hong-kong",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "censtatd/industrial-production-index-hong-kong": {
+      "providers": [
+        {
+          "binding": "own:censtatd/industrial-production-index-hong-kong",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "censtatd/job-vacancies-by-industry-hong-kong": {
+      "providers": [
+        {
+          "binding": "own:censtatd/job-vacancies-by-industry-hong-kong",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "censtatd/labour-force-statistics-hong-kong": {
+      "providers": [
+        {
+          "binding": "own:censtatd/labour-force-statistics-hong-kong",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "censtatd/median-monthly-earnings-by-sex-hong-kong": {
+      "providers": [
+        {
+          "binding": "own:censtatd/median-monthly-earnings-by-sex-hong-kong",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "censtatd/merchandise-trade-totals-hong-kong": {
+      "providers": [
+        {
+          "binding": "own:censtatd/merchandise-trade-totals-hong-kong",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-18",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "censtatd/nominal-wage-index-by-industry-hong-kong": {
+      "providers": [
+        {
+          "binding": "own:censtatd/nominal-wage-index-by-industry-hong-kong",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "censtatd/restaurant-receipts-by-type-hong-kong": {
+      "providers": [
+        {
+          "binding": "own:censtatd/restaurant-receipts-by-type-hong-kong",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "censtatd/retail-sales-by-outlet-type-hong-kong": {
+      "providers": [
+        {
+          "binding": "own:censtatd/retail-sales-by-outlet-type-hong-kong",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "censtatd/trade-by-main-partner-hong-kong": {
+      "providers": [
+        {
+          "binding": "own:censtatd/trade-by-main-partner-hong-kong",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "censtatd/underlying-consumer-price-index-hong-kong": {
+      "providers": [
+        {
+          "binding": "own:censtatd/underlying-consumer-price-index-hong-kong",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "census/acs-variable": {
       "providers": [
         {
@@ -20580,7 +21124,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": null,
+          "last_ok_day": "2026-12-18",
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -20612,7 +21156,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": null,
+          "last_ok_day": "2026-12-18",
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -20836,7 +21380,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": null,
+          "last_ok_day": "2026-12-18",
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -35780,7 +36324,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": null,
+          "last_ok_day": "2026-12-18",
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -39716,7 +40260,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": null,
+          "last_ok_day": "2026-12-18",
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -40932,7 +41476,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": null,
+          "last_ok_day": "2026-12-18",
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -51919,6 +52463,262 @@
           },
           "samples": "1-9",
           "success_rate": 0.75,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "oenb/austrian-government-bond-yields-oenb": {
+      "providers": [
+        {
+          "binding": "own:oenb/austrian-government-bond-yields-oenb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "oenb/bank-capital-oenb": {
+      "providers": [
+        {
+          "binding": "own:oenb/bank-capital-oenb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "oenb/bank-deposit-rates-oenb": {
+      "providers": [
+        {
+          "binding": "own:oenb/bank-deposit-rates-oenb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "oenb/bank-lending-rates-oenb": {
+      "providers": [
+        {
+          "binding": "own:oenb/bank-lending-rates-oenb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-18",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "oenb/bank-loans-and-securities-oenb": {
+      "providers": [
+        {
+          "binding": "own:oenb/bank-loans-and-securities-oenb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "oenb/insurance-companies-assets-oenb": {
+      "providers": [
+        {
+          "binding": "own:oenb/insurance-companies-assets-oenb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-18",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "oenb/money-and-deposits-oenb": {
+      "providers": [
+        {
+          "binding": "own:oenb/money-and-deposits-oenb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "oenb/pension-funds-assets-oenb": {
+      "providers": [
+        {
+          "binding": "own:oenb/pension-funds-assets-oenb",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
           "traffic": {
             "p50_ms": null,
             "p95_ms": null,
@@ -64504,6 +65304,774 @@
         }
       ]
     },
+    "statat/collective-wage-index-by-industry-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/collective-wage-index-by-industry-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/construction-cost-index-residential-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/construction-cost-index-residential-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/construction-price-index-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/construction-price-index-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/consumer-price-index-by-division-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/consumer-price-index-by-division-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/employment-by-industry-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/employment-by-industry-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/employment-rate-by-group-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/employment-rate-by-group-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/foreign-trade-by-country-group-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/foreign-trade-by-country-group-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/foreign-trade-by-product-group-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/foreign-trade-by-product-group-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/government-gross-debt-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/government-gross-debt-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/gross-earnings-index-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/gross-earnings-index-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/harmonised-consumer-price-index-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/harmonised-consumer-price-index-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/house-price-index-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/house-price-index-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-18",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/industrial-production-index-by-province-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/industrial-production-index-by-province-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/industry-turnover-index-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/industry-turnover-index-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/new-car-registrations-by-make-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/new-car-registrations-by-make-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/owner-occupied-housing-price-index-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/owner-occupied-housing-price-index-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/producer-price-index-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/producer-price-index-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/quarterly-national-accounts-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/quarterly-national-accounts-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/tourism-by-accommodation-type-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/tourism-by-accommodation-type-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-18",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/trade-turnover-index-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/trade-turnover-index-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/unemployment-rate-by-group-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/unemployment-rate-by-group-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/used-car-registrations-by-make-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/used-car-registrations-by-make-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/weekly-deaths-by-province-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/weekly-deaths-by-province-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-18",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "statat/wholesale-price-index-austria": {
+      "providers": [
+        {
+          "binding": "own:statat/wholesale-price-index-austria",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "statcan/alberta-unemployment-rate": {
       "providers": [
         {
@@ -68068,7 +69636,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": null,
+          "last_ok_day": "2026-12-18",
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -77589,7 +79157,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-18T18:06:49.684Z",
+  "generated_at": "2026-12-18T21:57:21.675Z",
   "method": "success_rate = share of calls the provider answered with HTTP 200, over the daily probes plus, once a provider has 20 or more real calls in the window, real calls too (cache misses only; 5xx and upstream failures count against it, 4xx is the caller's and is left out). p50_ms and p95_ms are over successful calls. samples is a bucket of the call count.",
   "schema": "https://data.openkrill.app/catalog/schema/health.schema.json",
   "window_days": 7
