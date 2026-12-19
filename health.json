@@ -6140,6 +6140,262 @@
         }
       ]
     },
+    "boe/bank-rate-boe": {
+      "providers": [
+        {
+          "binding": "own:boe/bank-rate-boe",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-18",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "boe/credit-lending-boe": {
+      "providers": [
+        {
+          "binding": "own:boe/credit-lending-boe",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "boe/gilt-par-yields-boe": {
+      "providers": [
+        {
+          "binding": "own:boe/gilt-par-yields-boe",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-18",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "boe/household-interest-rates-boe": {
+      "providers": [
+        {
+          "binding": "own:boe/household-interest-rates-boe",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "boe/money-supply-boe": {
+      "providers": [
+        {
+          "binding": "own:boe/money-supply-boe",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "boe/mortgage-approvals-boe": {
+      "providers": [
+        {
+          "binding": "own:boe/mortgage-approvals-boe",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "boe/mortgage-rates-boe": {
+      "providers": [
+        {
+          "binding": "own:boe/mortgage-rates-boe",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-18",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "boe/sonia-rate-boe": {
+      "providers": [
+        {
+          "binding": "own:boe/sonia-rate-boe",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-18",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "brasilapi/banks": {
       "providers": [
         {
@@ -16996,7 +17252,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": null,
+          "last_ok_day": "2026-12-19",
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -19684,7 +19940,7 @@
             "samples": "withheld",
             "success_rate": null
           },
-          "last_ok_day": null,
+          "last_ok_day": "2026-12-19",
           "p50_ms": null,
           "p95_ms": null,
           "probes": {
@@ -61720,6 +61976,1478 @@
         }
       ]
     },
+    "singstat/average-retail-prices-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/average-retail-prices-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-18",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/balance-of-payments-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/balance-of-payments-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-18",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/bank-loans-by-industry-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/bank-loans-by-industry-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/business-cessations-by-industry-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/business-cessations-by-industry-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/business-formations-by-industry-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/business-formations-by-industry-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/changi-aircraft-and-transit-passengers-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/changi-aircraft-and-transit-passengers-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/construction-material-prices-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/construction-material-prices-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/consumer-price-index-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/consumer-price-index-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-18",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/currency-in-circulation-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/currency-in-circulation-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/domestic-exports-non-oil-products-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/domestic-exports-non-oil-products-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/domestic-supply-price-index-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/domestic-supply-price-index-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/export-price-index-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/export-price-index-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/exports-by-trading-partner-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/exports-by-trading-partner-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/food-and-beverage-services-index-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/food-and-beverage-services-index-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/gdp-by-expenditure-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/gdp-by-expenditure-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-18",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/gdp-chained-dollars-by-industry-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/gdp-chained-dollars-by-industry-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/gdp-current-prices-by-industry-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/gdp-current-prices-by-industry-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/gdp-growth-by-industry-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/gdp-growth-by-industry-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/gdp-of-industry-groups-chained-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/gdp-of-industry-groups-chained-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/government-debt-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/government-debt-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/government-finance-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/government-finance-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/government-operating-revenue-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/government-operating-revenue-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/hotel-statistics-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/hotel-statistics-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/household-balance-sheet-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/household-balance-sheet-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/import-price-index-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/import-price-index-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/imports-by-trading-partner-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/imports-by-trading-partner-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/industrial-production-index-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/industrial-production-index-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/inflation-rate-by-category-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/inflation-rate-by-category-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/interest-rates-and-bond-yields-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/interest-rates-and-bond-yields-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-19",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/job-vacancies-by-industry-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/job-vacancies-by-industry-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/merchandise-exports-by-commodity-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/merchandise-exports-by-commodity-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/merchandise-imports-by-commodity-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/merchandise-imports-by-commodity-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/money-supply-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/money-supply-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/new-vehicle-registrations-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/new-vehicle-registrations-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/official-foreign-reserves-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/official-foreign-reserves-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/personal-disposable-income-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/personal-disposable-income-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/private-consumption-by-purpose-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/private-consumption-by-purpose-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/private-home-price-index-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/private-home-price-index-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-19",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/private-home-vacancy-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/private-home-vacancy-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/retail-sales-index-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/retail-sales-index-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/sea-cargo-and-shipping-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/sea-cargo-and-shipping-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/services-producer-price-index-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/services-producer-price-index-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/unemployment-rate-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/unemployment-rate-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-19",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/unit-business-cost-index-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/unit-business-cost-index-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/unit-labour-cost-index-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/unit-labour-cost-index-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": null,
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
+    "singstat/visitor-arrivals-by-origin-singapore": {
+      "providers": [
+        {
+          "binding": "own:singstat/visitor-arrivals-by-origin-singapore",
+          "id": "krilldata",
+          "includes_traffic": false,
+          "last_24h": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          },
+          "last_ok_day": "2026-12-19",
+          "p50_ms": null,
+          "p95_ms": null,
+          "probes": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "0",
+            "success_rate": null
+          },
+          "samples": "0",
+          "success_rate": null,
+          "traffic": {
+            "p50_ms": null,
+            "p95_ms": null,
+            "samples": "withheld",
+            "success_rate": null
+          }
+        }
+      ]
+    },
     "smard/generation": {
       "providers": [
         {
@@ -79157,7 +80885,7 @@
       ]
     }
   },
-  "generated_at": "2026-12-18T21:57:21.675Z",
+  "generated_at": "2026-12-19T01:16:19.520Z",
   "method": "success_rate = share of calls the provider answered with HTTP 200, over the daily probes plus, once a provider has 20 or more real calls in the window, real calls too (cache misses only; 5xx and upstream failures count against it, 4xx is the caller's and is left out). p50_ms and p95_ms are over successful calls. samples is a bucket of the call count.",
   "schema": "https://data.openkrill.app/catalog/schema/health.schema.json",
   "window_days": 7
